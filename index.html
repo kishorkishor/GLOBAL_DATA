@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mineral Atlas</title>
+  </head>
+  <body>
+    <div id="app" class="app">
+      <div id="globe-root" class="globe-root"></div>
+
+      <aside id="side-panel" class="side-panel">
+        <div id="panel-content" class="panel-scroll"></div>
+      </aside>
+
+      <div id="toolbar" class="toolbar">
+        <div class="toolbar-group toolbar-group-layer">
+          <label class="toolbar-label" for="layer-select">Layer</label>
+          <select id="layer-select" class="toolbar-control">
+            <option value="none">None</option>
+            <option value="mines">Mines</option>
+            <option value="planes">Planes</option>
+            <option value="boats">Boats</option>
+            <option value="trades">Trades</option>
+            <option value="sites">Sites</option>
+            <option value="weather">Weather</option>
+          </select>
+        </div>
+
+        <div class="toolbar-group toolbar-group-mode">
+          <span class="toolbar-label">Selection</span>
+          <div id="selection-mode" class="segmented-control">
+            <button class="segment-button is-active" data-mode="single" type="button">Single</button>
+            <button class="segment-button" data-mode="multi" type="button">Multi</button>
+          </div>
+        </div>
+
+        <div id="search-dock" class="toolbar-group toolbar-group-search">
+          <label class="toolbar-label" for="country-search">Country</label>
+          <div class="search-shell">
+            <input
+              id="country-search"
+              class="toolbar-control"
+              type="search"
+              placeholder="Loading countries..."
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <div id="search-results" class="search-results" hidden></div>
+          </div>
+        </div>
+
+        <div class="toolbar-group toolbar-group-action">
+          <button id="clear-selection" class="toolbar-action" type="button">Clear</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="tooltip"></div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

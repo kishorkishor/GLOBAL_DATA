@@ -1,0 +1,6534 @@
+[
+  {
+    "id": "AFG",
+    "iso3": "AFG",
+    "name": "Afghanistan",
+    "displayName": "Afghanistan",
+    "aliases": [],
+    "governmentUrl": "http://president.gov.af/en",
+    "currentlyMined": [
+      "Coal",
+      "Natural Gas",
+      "Copper",
+      "Marble"
+    ],
+    "foundMinerals": [
+      "Lithium",
+      "Rare Earth Elements",
+      "Iron Ore",
+      "Chromite",
+      "Precious Stones",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Rare Earth Elements",
+      "Lithium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 66.496586,
+    "labelLat": 34.164262,
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "mapName": "Afghanistan",
+    "fullMapName": "Afghanistan"
+  },
+  {
+    "id": "ALB",
+    "iso3": "ALB",
+    "name": "Albania",
+    "displayName": "Albania",
+    "aliases": [],
+    "governmentUrl": "http://www.e-albania.al/",
+    "currentlyMined": [
+      "Chromium",
+      "Nickel",
+      "Copper"
+    ],
+    "foundMinerals": [
+      "Bauxite",
+      "Mineral Resources",
+      "Coal"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Nickel"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 20.11384,
+    "labelLat": 40.654855,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "Albania",
+    "fullMapName": "Albania"
+  },
+  {
+    "id": "DZA",
+    "iso3": "DZA",
+    "name": "Algeria",
+    "displayName": "Algeria",
+    "aliases": [],
+    "governmentUrl": "http://www.el-mouradia.dz/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Phosphates"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Lead",
+      "Zinc",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Rare Earth Elements"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 2.808241,
+    "labelLat": 27.397406,
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "mapName": "Algeria",
+    "fullMapName": "Algeria"
+  },
+  {
+    "id": "AND",
+    "iso3": "AND",
+    "name": "Andorra",
+    "displayName": "Andorra",
+    "aliases": [],
+    "governmentUrl": "https://www.govern.ad/",
+    "currentlyMined": [
+      "Iron Ore (Limited)",
+      "Lead",
+      "Mineral Water"
+    ],
+    "foundMinerals": [
+      "Lead",
+      "Iron Ore",
+      "Timber"
+    ],
+    "potentialMinerals": [
+      "Minor Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 1.5857735,
+    "labelLat": 42.5390195,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Andorra"
+  },
+  {
+    "id": "AGO",
+    "iso3": "AGO",
+    "name": "Angola",
+    "displayName": "Angola",
+    "aliases": [],
+    "governmentUrl": "http://www.governo.gov.ao/",
+    "currentlyMined": [
+      "Petroleum",
+      "Diamonds",
+      "Iron Ore",
+      "Copper",
+      "Manganese"
+    ],
+    "foundMinerals": [
+      "Phosphates",
+      "Uranium",
+      "Feldspar"
+    ],
+    "potentialMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Manganese"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 17.984249,
+    "labelLat": -12.182762,
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "mapName": "Angola",
+    "fullMapName": "Angola"
+  },
+  {
+    "id": "ATG",
+    "iso3": "ATG",
+    "name": "Antigua and Barbuda",
+    "displayName": "Antigua and Barbuda",
+    "aliases": [],
+    "governmentUrl": "https://ab.gov.ag/",
+    "currentlyMined": [
+      "Aggregates (Sand, Gravel)"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Clay"
+    ],
+    "potentialMinerals": [
+      "Minor Construction Materials"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": -62.007926,
+    "labelLat": 17.329829,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Antigua and Barbuda"
+  },
+  {
+    "id": "ARG",
+    "iso3": "ARG",
+    "name": "Argentina",
+    "displayName": "Argentina",
+    "aliases": [],
+    "governmentUrl": "http://www.argentina.gob.ar/",
+    "currentlyMined": [
+      "Coal",
+      "Copper",
+      "Gold",
+      "Lithium",
+      "Silver",
+      "Zinc"
+    ],
+    "foundMinerals": [
+      "Petroleum",
+      "Natural Gas",
+      "Borates",
+      "Potash"
+    ],
+    "potentialMinerals": [
+      "Lithium",
+      "Rare Earth Elements"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -64.173331,
+    "labelLat": -33.501159,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Argentina",
+    "fullMapName": "Argentina"
+  },
+  {
+    "id": "ARM",
+    "iso3": "ARM",
+    "name": "Armenia",
+    "displayName": "Armenia",
+    "aliases": [],
+    "governmentUrl": "https://www.e-gov.am/",
+    "currentlyMined": [
+      "Copper",
+      "Molybdenum",
+      "Gold",
+      "Zinc"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Manganese",
+      "Rare Metals"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Molybdenum"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 44.800564,
+    "labelLat": 40.459077,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Armenia",
+    "fullMapName": "Armenia"
+  },
+  {
+    "id": "AUS",
+    "iso3": "AUS",
+    "name": "Australia",
+    "displayName": "Australia",
+    "aliases": [],
+    "governmentUrl": "https://www.australia.gov.au/",
+    "currentlyMined": [
+      "Iron Ore",
+      "Coal",
+      "Gold",
+      "Lithium",
+      "Copper",
+      "Nickel",
+      "Bauxite",
+      "Zinc",
+      "Silver",
+      "Rare Earths"
+    ],
+    "foundMinerals": [
+      "Uranium",
+      "Lead",
+      "Tin",
+      "Manganese",
+      "Diamonds"
+    ],
+    "potentialMinerals": [
+      "Rare Earth Elements",
+      "Lithium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 134.04972,
+    "labelLat": -24.129522,
+    "continent": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "mapName": "Australia",
+    "fullMapName": "Australia"
+  },
+  {
+    "id": "AUT",
+    "iso3": "AUT",
+    "name": "Austria",
+    "displayName": "Austria",
+    "aliases": [],
+    "governmentUrl": "https://www.austria.gv.at/",
+    "currentlyMined": [
+      "Magnesite",
+      "Salt",
+      "Limestone",
+      "Clay"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Graphite"
+    ],
+    "potentialMinerals": [
+      "Minor Industrial Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 14.130515,
+    "labelLat": 47.518859,
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "mapName": "Austria",
+    "fullMapName": "Austria"
+  },
+  {
+    "id": "AZE",
+    "iso3": "AZE",
+    "name": "Azerbaijan",
+    "displayName": "Azerbaijan",
+    "aliases": [],
+    "governmentUrl": "https://www.opendata.az/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Iron Ore",
+      "Copper",
+      "Zinc",
+      "Aluminum"
+    ],
+    "foundMinerals": [
+      "Molybdenum",
+      "Gold",
+      "Silver",
+      "Chromite"
+    ],
+    "potentialMinerals": [
+      "Natural Gas",
+      "Oil"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 47.210994,
+    "labelLat": 40.402387,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Azerbaijan",
+    "fullMapName": "Azerbaijan"
+  },
+  {
+    "id": "BHS",
+    "iso3": "BHS",
+    "name": "Bahamas",
+    "displayName": "Bahamas",
+    "aliases": [
+      "The Bahamas"
+    ],
+    "governmentUrl": "https://www.bahamas.gov.bs/",
+    "currentlyMined": [
+      "Aggregates (Sand, Gravel, Crushed Stone)"
+    ],
+    "foundMinerals": [
+      "Limestone"
+    ],
+    "potentialMinerals": [
+      "Minor Construction Materials"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -77.146688,
+    "labelLat": 26.401789,
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "mapName": "Bahamas",
+    "fullMapName": "The Bahamas"
+  },
+  {
+    "id": "BHR",
+    "iso3": "BHR",
+    "name": "Bahrain",
+    "displayName": "Bahrain",
+    "aliases": [],
+    "governmentUrl": "https://www.data.gov.bh/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Pearls"
+    ],
+    "foundMinerals": [
+      "Salt",
+      "Minerals"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 50.6002025,
+    "labelLat": 25.933664999999998,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Bahrain"
+  },
+  {
+    "id": "BGD",
+    "iso3": "BGD",
+    "name": "Bangladesh",
+    "displayName": "Bangladesh",
+    "aliases": [],
+    "governmentUrl": "http://data.gov.bd/",
+    "currentlyMined": [
+      "Natural Gas",
+      "Coal",
+      "Ceramic Clay"
+    ],
+    "foundMinerals": [
+      "Titanium Ore",
+      "Feldspar",
+      "Limestone",
+      "Silica Sand"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Natural Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 89.684963,
+    "labelLat": 24.214956,
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "mapName": "Bangladesh",
+    "fullMapName": "Bangladesh"
+  },
+  {
+    "id": "BRB",
+    "iso3": "BRB",
+    "name": "Barbados",
+    "displayName": "Barbados",
+    "aliases": [],
+    "governmentUrl": "https://www.barbados.gov.bb/",
+    "currentlyMined": [
+      "Petroleum (Limited)",
+      "Natural Gas"
+    ],
+    "foundMinerals": [
+      "Limestone"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": -59.5405575,
+    "labelLat": 13.197862,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Barbados"
+  },
+  {
+    "id": "BLR",
+    "iso3": "BLR",
+    "name": "Belarus",
+    "displayName": "Belarus",
+    "aliases": [],
+    "governmentUrl": "https://opendata.by/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Potash",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Peat",
+      "Coal",
+      "Iron Ore",
+      "Copper"
+    ],
+    "potentialMinerals": [
+      "Potash",
+      "Oil"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 28.417701,
+    "labelLat": 53.821888,
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "mapName": "Belarus",
+    "fullMapName": "Belarus"
+  },
+  {
+    "id": "BEL",
+    "iso3": "BEL",
+    "name": "Belgium",
+    "displayName": "Belgium",
+    "aliases": [],
+    "governmentUrl": "http://data.gov.be/",
+    "currentlyMined": [
+      "Construction Materials",
+      "Silica Sand"
+    ],
+    "foundMinerals": [
+      "Carbonates",
+      "Coal (Historical)",
+      "Limestone"
+    ],
+    "potentialMinerals": [
+      "Minor Industrial Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 4.800448,
+    "labelLat": 50.785392,
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "mapName": "Belgium",
+    "fullMapName": "Belgium"
+  },
+  {
+    "id": "BLZ",
+    "iso3": "BLZ",
+    "name": "Belize",
+    "displayName": "Belize",
+    "aliases": [],
+    "governmentUrl": "https://www.belize.gov.bz/",
+    "currentlyMined": [
+      "Petroleum",
+      "Aggregates"
+    ],
+    "foundMinerals": [
+      "Natural Gas",
+      "Limestone",
+      "Dolomite"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -88.712962,
+    "labelLat": 17.202068,
+    "continent": "North America",
+    "subregion": "Central America",
+    "mapName": "Belize",
+    "fullMapName": "Belize"
+  },
+  {
+    "id": "BEN",
+    "iso3": "BEN",
+    "name": "Benin",
+    "displayName": "Benin",
+    "aliases": [],
+    "governmentUrl": "https://data.gouv.bj/",
+    "currentlyMined": [
+      "Iron Ore",
+      "Gold",
+      "Marble",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Phosphates",
+      "Bauxite",
+      "Chromite"
+    ],
+    "potentialMinerals": [
+      "Iron Ore",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 2.352018,
+    "labelLat": 10.324775,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Benin",
+    "fullMapName": "Benin"
+  },
+  {
+    "id": "BTN",
+    "iso3": "BTN",
+    "name": "Bhutan",
+    "displayName": "Bhutan",
+    "aliases": [],
+    "governmentUrl": "https://data.bhutan.gov.bt/",
+    "currentlyMined": [
+      "Gypsum",
+      "Dolomite",
+      "Limestone",
+      "Granite"
+    ],
+    "foundMinerals": [
+      "Coal",
+      "Clay",
+      "Feldspar"
+    ],
+    "potentialMinerals": [
+      "Minor Industrial Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 90.040294,
+    "labelLat": 27.536685,
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "mapName": "Bhutan",
+    "fullMapName": "Bhutan"
+  },
+  {
+    "id": "BOL",
+    "iso3": "BOL",
+    "name": "Bolivia",
+    "displayName": "Bolivia",
+    "aliases": [],
+    "governmentUrl": "http://datos.gob.bo/",
+    "currentlyMined": [
+      "Tin",
+      "Silver",
+      "Gold",
+      "Lithium",
+      "Zinc",
+      "Lead",
+      "Copper"
+    ],
+    "foundMinerals": [
+      "Wolfram",
+      "Antimony",
+      "Bauxite"
+    ],
+    "potentialMinerals": [
+      "Lithium",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -64.593433,
+    "labelLat": -16.666015,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Bolivia",
+    "fullMapName": "Bolivia"
+  },
+  {
+    "id": "BIH",
+    "iso3": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "displayName": "Bosnia and Herzegovina",
+    "aliases": [
+      "Bosnia and Herz."
+    ],
+    "governmentUrl": "https://cbbh.ba/",
+    "currentlyMined": [
+      "Coal",
+      "Iron Ore",
+      "Zinc",
+      "Lead",
+      "Bauxite"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Salt",
+      "Limestone",
+      "Manganese"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Metals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 18.06841,
+    "labelLat": 44.091051,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "Bosnia and Herz.",
+    "fullMapName": "Bosnia and Herzegovina"
+  },
+  {
+    "id": "BWA",
+    "iso3": "BWA",
+    "name": "Botswana",
+    "displayName": "Botswana",
+    "aliases": [],
+    "governmentUrl": "https://www.botswana.gov.bw/",
+    "currentlyMined": [
+      "Diamonds",
+      "Copper",
+      "Coal",
+      "Nickel",
+      "Iron Ore",
+      "Soda Ash"
+    ],
+    "foundMinerals": [
+      "Potash",
+      "Salt",
+      "Silver",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 24.179216,
+    "labelLat": -22.102634,
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "mapName": "Botswana",
+    "fullMapName": "Botswana"
+  },
+  {
+    "id": "BRA",
+    "iso3": "BRA",
+    "name": "Brazil",
+    "displayName": "Brazil",
+    "aliases": [],
+    "governmentUrl": "https://www.gov.br/",
+    "currentlyMined": [
+      "Iron Ore",
+      "Bauxite",
+      "Manganese",
+      "Nickel",
+      "Niobium",
+      "Gold",
+      "Silver",
+      "Copper",
+      "Tin"
+    ],
+    "foundMinerals": [
+      "Phosphates",
+      "Petroleum",
+      "Natural Gas",
+      "Rare Earths"
+    ],
+    "potentialMinerals": [
+      "Iron Ore",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -49.55945,
+    "labelLat": -12.098687,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Brazil",
+    "fullMapName": "Brazil"
+  },
+  {
+    "id": "BRN",
+    "iso3": "BRN",
+    "name": "Brunei",
+    "displayName": "Brunei",
+    "aliases": [],
+    "governmentUrl": "https://www.data.gov.bn/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas"
+    ],
+    "foundMinerals": [
+      "Aggregates",
+      "Minerals"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 114.551943,
+    "labelLat": 4.448298,
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "mapName": "Brunei",
+    "fullMapName": "Brunei"
+  },
+  {
+    "id": "BGR",
+    "iso3": "BGR",
+    "name": "Bulgaria",
+    "displayName": "Bulgaria",
+    "aliases": [],
+    "governmentUrl": "https://data.egov.bg/",
+    "currentlyMined": [
+      "Coal",
+      "Copper",
+      "Lead",
+      "Zinc",
+      "Bauxite",
+      "Timber"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Manganese",
+      "Chromite"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Metals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 25.15709,
+    "labelLat": 42.508785,
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "mapName": "Bulgaria",
+    "fullMapName": "Bulgaria"
+  },
+  {
+    "id": "BFA",
+    "iso3": "BFA",
+    "name": "Burkina Faso",
+    "displayName": "Burkina Faso",
+    "aliases": [],
+    "governmentUrl": "https://www.data.gov.bf/",
+    "currentlyMined": [
+      "Gold",
+      "Zinc",
+      "Manganese",
+      "Iron Ore",
+      "Lead"
+    ],
+    "foundMinerals": [
+      "Silver",
+      "Copper",
+      "Granite",
+      "Limestone"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -1.36388,
+    "labelLat": 12.673048,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Burkina Faso",
+    "fullMapName": "Burkina Faso"
+  },
+  {
+    "id": "BDI",
+    "iso3": "BDI",
+    "name": "Burundi",
+    "displayName": "Burundi",
+    "aliases": [],
+    "governmentUrl": "https://data.bi.gov.bi/",
+    "currentlyMined": [
+      "Cobalt",
+      "Copper",
+      "Tin",
+      "Tantalum",
+      "Gold",
+      "Tungsten (Conflict Minerals)"
+    ],
+    "foundMinerals": [
+      "Niobium",
+      "Rare Earth Oxides",
+      "Uranium",
+      "Vanadium"
+    ],
+    "potentialMinerals": [
+      "Cobalt",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 29.917086,
+    "labelLat": -3.332836,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Burundi",
+    "fullMapName": "Burundi"
+  },
+  {
+    "id": "CPV",
+    "iso3": "CPV",
+    "name": "Cabo Verde",
+    "displayName": "Cabo Verde",
+    "aliases": [],
+    "governmentUrl": "https://www.data.cv/",
+    "currentlyMined": [
+      "Aggregates (Salt, Aggregates)"
+    ],
+    "foundMinerals": [
+      "Basalt",
+      "Limestone"
+    ],
+    "potentialMinerals": [
+      "Minor Construction Materials"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": -24.0134985,
+    "labelLat": 16.000271,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Cabo Verde"
+  },
+  {
+    "id": "KHM",
+    "iso3": "KHM",
+    "name": "Cambodia",
+    "displayName": "Cambodia",
+    "aliases": [],
+    "governmentUrl": "https://data.go.kh/",
+    "currentlyMined": [
+      "Bauxite",
+      "Iron Ore",
+      "Manganese",
+      "Phosphates",
+      "Gas",
+      "Oil",
+      "Gemstones"
+    ],
+    "foundMinerals": [
+      "Timber",
+      "Hydropower"
+    ],
+    "potentialMinerals": [
+      "Iron Ore",
+      "Oil"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 104.50487,
+    "labelLat": 12.647584,
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "mapName": "Cambodia",
+    "fullMapName": "Cambodia"
+  },
+  {
+    "id": "CMR",
+    "iso3": "CMR",
+    "name": "Cameroon",
+    "displayName": "Cameroon",
+    "aliases": [],
+    "governmentUrl": "https://data.cm/",
+    "currentlyMined": [
+      "Petroleum",
+      "Bauxite",
+      "Iron Ore",
+      "Diamonds",
+      "Gold"
+    ],
+    "foundMinerals": [
+      "Tin",
+      "Tungsten",
+      "Uranium",
+      "Phosphates"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 12.473488,
+    "labelLat": 4.585041,
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "mapName": "Cameroon",
+    "fullMapName": "Cameroon"
+  },
+  {
+    "id": "CAN",
+    "iso3": "CAN",
+    "name": "Canada",
+    "displayName": "Canada",
+    "aliases": [],
+    "governmentUrl": "https://open.canada.ca/",
+    "currentlyMined": [
+      "Iron Ore",
+      "Copper",
+      "Nickel",
+      "Potash",
+      "Uranium",
+      "Gold",
+      "Cobalt",
+      "Zinc"
+    ],
+    "foundMinerals": [
+      "Coal",
+      "Natural Gas",
+      "Oil",
+      "Rare Earths",
+      "Lithium"
+    ],
+    "potentialMinerals": [
+      "Rare Earth Elements",
+      "Lithium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -101.9107,
+    "labelLat": 60.324287,
+    "continent": "North America",
+    "subregion": "Northern America",
+    "mapName": "Canada",
+    "fullMapName": "Canada"
+  },
+  {
+    "id": "CAF",
+    "iso3": "CAF",
+    "name": "Central African Republic",
+    "displayName": "Central African Republic",
+    "aliases": [
+      "Central African Rep."
+    ],
+    "governmentUrl": "https://rca.gov.cf/",
+    "currentlyMined": [
+      "Diamonds",
+      "Gold",
+      "Uranium"
+    ],
+    "foundMinerals": [
+      "Zinc",
+      "Tin",
+      "Iron Ore",
+      "Rare Earths"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Uranium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 20.906897,
+    "labelLat": 6.989681,
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "mapName": "Central African Rep.",
+    "fullMapName": "Central African Republic"
+  },
+  {
+    "id": "TCD",
+    "iso3": "TCD",
+    "name": "Chad",
+    "displayName": "Chad",
+    "aliases": [],
+    "governmentUrl": "https://data.td/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Gold",
+      "Tin"
+    ],
+    "foundMinerals": [
+      "Uranium",
+      "Phosphates",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 18.645041,
+    "labelLat": 15.142959,
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "mapName": "Chad",
+    "fullMapName": "Chad"
+  },
+  {
+    "id": "CHL",
+    "iso3": "CHL",
+    "name": "Chile",
+    "displayName": "Chile",
+    "aliases": [],
+    "governmentUrl": "https://datos.gob.cl/",
+    "currentlyMined": [
+      "Copper",
+      "Molybdenum",
+      "Lithium",
+      "Gold",
+      "Silver",
+      "Iron Ore",
+      "Nitrates"
+    ],
+    "foundMinerals": [
+      "Rhenium",
+      "Cobalt",
+      "Iodine",
+      "Potash"
+    ],
+    "potentialMinerals": [
+      "Lithium",
+      "Cobalt"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -72.318871,
+    "labelLat": -38.151771,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Chile",
+    "fullMapName": "Chile"
+  },
+  {
+    "id": "CHN",
+    "iso3": "CHN",
+    "name": "China",
+    "displayName": "China",
+    "aliases": [],
+    "governmentUrl": "https://data.stats.gov.cn/",
+    "currentlyMined": [
+      "Coal",
+      "Iron Ore",
+      "Copper",
+      "Aluminum",
+      "Gold",
+      "Zinc",
+      "Lead",
+      "Rare Earths",
+      "Tungsten",
+      "Molybdenum"
+    ],
+    "foundMinerals": [
+      "Petroleum",
+      "Natural Gas",
+      "Uranium",
+      "Phosphates",
+      "Tin",
+      "Manganese"
+    ],
+    "potentialMinerals": [
+      "Rare Earths",
+      "Uranium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 106.337289,
+    "labelLat": 32.498178,
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "mapName": "China",
+    "fullMapName": "China"
+  },
+  {
+    "id": "COL",
+    "iso3": "COL",
+    "name": "Colombia",
+    "displayName": "Colombia",
+    "aliases": [],
+    "governmentUrl": "https://datos.gov.co/",
+    "currentlyMined": [
+      "Coal",
+      "Petroleum",
+      "Natural Gas",
+      "Gold",
+      "Copper",
+      "Emeralds",
+      "Nickel"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Zinc",
+      "Diamonds",
+      "Silver"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Nickel",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -73.174347,
+    "labelLat": 3.373111,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Colombia",
+    "fullMapName": "Colombia"
+  },
+  {
+    "id": "COM",
+    "iso3": "COM",
+    "name": "Comoros",
+    "displayName": "Comoros",
+    "aliases": [],
+    "governmentUrl": "https://data.km/",
+    "currentlyMined": [
+      "Mineral Resources (Limited)"
+    ],
+    "foundMinerals": [
+      "Volcanic Minerals",
+      "Basalt"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 43.871145,
+    "labelLat": -11.8707825,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Comoros"
+  },
+  {
+    "id": "COG",
+    "iso3": "COG",
+    "name": "Congo (Congo-Brazzaville)",
+    "displayName": "Congo (Congo-Brazzaville)",
+    "aliases": [
+      "Congo",
+      "Republic of the Congo"
+    ],
+    "governmentUrl": "https://data.congo.cg/",
+    "currentlyMined": [
+      "Petroleum",
+      "Diamonds",
+      "Gold",
+      "Zinc",
+      "Copper"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Phosphates",
+      "Cobalt"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 15.9005,
+    "labelLat": 0.142331,
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "mapName": "Congo",
+    "fullMapName": "Republic of the Congo"
+  },
+  {
+    "id": "CRI",
+    "iso3": "CRI",
+    "name": "Costa Rica",
+    "displayName": "Costa Rica",
+    "aliases": [],
+    "governmentUrl": "https://data.gob.cr/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Hydropower",
+      "Geothermal"
+    ],
+    "potentialMinerals": [
+      "Rare Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -84.077922,
+    "labelLat": 10.0651,
+    "continent": "North America",
+    "subregion": "Central America",
+    "mapName": "Costa Rica",
+    "fullMapName": "Costa Rica"
+  },
+  {
+    "id": "CIV",
+    "iso3": "CIV",
+    "name": "Côte d'Ivoire",
+    "displayName": "Côte d'Ivoire",
+    "aliases": [
+      "Ivory Coast"
+    ],
+    "governmentUrl": "https://data.gouv.ci/",
+    "currentlyMined": [
+      "Gold",
+      "Diamonds",
+      "Manganese",
+      "Nickel",
+      "Bauxite",
+      "Copper"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Cobalt",
+      "Phosphates"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -5.568618,
+    "labelLat": 7.49139,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Côte d'Ivoire",
+    "fullMapName": "Ivory Coast"
+  },
+  {
+    "id": "HRV",
+    "iso3": "HRV",
+    "name": "Croatia",
+    "displayName": "Croatia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.hr/",
+    "currentlyMined": [
+      "Petroleum",
+      "Coal",
+      "Bauxite",
+      "Clay"
+    ],
+    "foundMinerals": [
+      "Gypsum",
+      "Limestone",
+      "Dolomite",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Oil"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 16.37241,
+    "labelLat": 45.805799,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "Croatia",
+    "fullMapName": "Croatia"
+  },
+  {
+    "id": "CUB",
+    "iso3": "CUB",
+    "name": "Cuba",
+    "displayName": "Cuba",
+    "aliases": [],
+    "governmentUrl": "https://data.gob.cu/",
+    "currentlyMined": [
+      "Nickel",
+      "Cobalt",
+      "Copper",
+      "Chromite",
+      "Iron Ore",
+      "Gold"
+    ],
+    "foundMinerals": [
+      "Uranium",
+      "Manganese",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Nickel",
+      "Cobalt"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -77.975855,
+    "labelLat": 21.334024,
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "mapName": "Cuba",
+    "fullMapName": "Cuba"
+  },
+  {
+    "id": "CYP",
+    "iso3": "CYP",
+    "name": "Cyprus",
+    "displayName": "Cyprus",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.cy/",
+    "currentlyMined": [
+      "Copper",
+      "Pyrites",
+      "Gypsum",
+      "Limestone",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Chromite",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 33.084182,
+    "labelLat": 34.913329,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Cyprus",
+    "fullMapName": "Cyprus"
+  },
+  {
+    "id": "CZE",
+    "iso3": "CZE",
+    "name": "Czechia (Czech Republic)",
+    "displayName": "Czechia (Czech Republic)",
+    "aliases": [
+      "Czechia",
+      "Czechia"
+    ],
+    "governmentUrl": "https://data.gov.cz/",
+    "currentlyMined": [
+      "Hard Coal",
+      "Soft Coal",
+      "Kaolin",
+      "Graphite",
+      "Clay"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Lead",
+      "Zinc",
+      "Uranium",
+      "Timber"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 15.377555,
+    "labelLat": 49.882364,
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "mapName": "Czechia",
+    "fullMapName": "Czechia"
+  },
+  {
+    "id": "COD",
+    "iso3": "COD",
+    "name": "Democratic Republic of the Congo",
+    "displayName": "Democratic Republic of the Congo",
+    "aliases": [
+      "Dem. Rep. Congo"
+    ],
+    "governmentUrl": "https://data.gov.cd/",
+    "currentlyMined": [
+      "Cobalt",
+      "Copper",
+      "Diamonds",
+      "Gold",
+      "Zinc",
+      "Tin",
+      "Tantalum",
+      "Tungsten (Conflict Minerals)"
+    ],
+    "foundMinerals": [
+      "Lithium",
+      "Rare Earths",
+      "Petroleum",
+      "Natural Gas",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Cobalt",
+      "Copper",
+      "Lithium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 23.458829,
+    "labelLat": -1.858167,
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "mapName": "Dem. Rep. Congo",
+    "fullMapName": "Democratic Republic of the Congo"
+  },
+  {
+    "id": "DNK",
+    "iso3": "DNK",
+    "name": "Denmark",
+    "displayName": "Denmark",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.dk/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Aggregates",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Chalk",
+      "Limestone",
+      "Kaolin",
+      "Clay"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 9.018163,
+    "labelLat": 55.966965,
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "mapName": "Denmark",
+    "fullMapName": "Denmark"
+  },
+  {
+    "id": "DJI",
+    "iso3": "DJI",
+    "name": "Djibouti",
+    "displayName": "Djibouti",
+    "aliases": [],
+    "governmentUrl": "https://data.dj.gov/",
+    "currentlyMined": [
+      "Aggregates",
+      "Salt",
+      "Geothermal"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Volcanic Minerals"
+    ],
+    "potentialMinerals": [
+      "Geothermal Energy"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 42.498825,
+    "labelLat": 11.976343,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Djibouti",
+    "fullMapName": "Djibouti"
+  },
+  {
+    "id": "DMA",
+    "iso3": "DMA",
+    "name": "Dominica",
+    "displayName": "Dominica",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.dm/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Hydropower",
+      "Geothermal"
+    ],
+    "potentialMinerals": [
+      "Geothermal Energy"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": -61.3690895,
+    "labelLat": 15.417833000000002,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Dominica"
+  },
+  {
+    "id": "DOM",
+    "iso3": "DOM",
+    "name": "Dominican Republic",
+    "displayName": "Dominican Republic",
+    "aliases": [
+      "Dominican Rep."
+    ],
+    "governmentUrl": "https://data.gob.do/",
+    "currentlyMined": [
+      "Gold",
+      "Silver",
+      "Nickel",
+      "Bauxite"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Iron Ore",
+      "Zinc",
+      "Petroleum"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Nickel"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -70.653998,
+    "labelLat": 19.104137,
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "mapName": "Dominican Rep.",
+    "fullMapName": "Dominican Republic"
+  },
+  {
+    "id": "ECU",
+    "iso3": "ECU",
+    "name": "Ecuador",
+    "displayName": "Ecuador",
+    "aliases": [],
+    "governmentUrl": "https://www.datos.gob.ec/",
+    "currentlyMined": [
+      "Petroleum",
+      "Gold",
+      "Silver",
+      "Copper",
+      "Zinc"
+    ],
+    "foundMinerals": [
+      "Natural Gas",
+      "Coal",
+      "Phosphates",
+      "Limestone"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -78.188375,
+    "labelLat": -1.259076,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Ecuador",
+    "fullMapName": "Ecuador"
+  },
+  {
+    "id": "EGY",
+    "iso3": "EGY",
+    "name": "Egypt",
+    "displayName": "Egypt",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.eg/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Gold",
+      "Iron Ore",
+      "Phosphates",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Gypsum",
+      "Talc",
+      "Rare Earths"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 29.445837,
+    "labelLat": 26.186173,
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "mapName": "Egypt",
+    "fullMapName": "Egypt"
+  },
+  {
+    "id": "SLV",
+    "iso3": "SLV",
+    "name": "El Salvador",
+    "displayName": "El Salvador",
+    "aliases": [],
+    "governmentUrl": "https://datos.gob.sv/",
+    "currentlyMined": [
+      "Aggregates",
+      "Gold (Limited)",
+      "Geothermal"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Dolomite",
+      "Clay"
+    ],
+    "potentialMinerals": [
+      "Geothermal Energy"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -88.890124,
+    "labelLat": 13.685371,
+    "continent": "North America",
+    "subregion": "Central America",
+    "mapName": "El Salvador",
+    "fullMapName": "El Salvador"
+  },
+  {
+    "id": "GNQ",
+    "iso3": "GNQ",
+    "name": "Equatorial Guinea",
+    "displayName": "Equatorial Guinea",
+    "aliases": [
+      "Eq. Guinea"
+    ],
+    "governmentUrl": "https://data.ge/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Gold",
+      "Timber"
+    ],
+    "foundMinerals": [
+      "Titanium Ore",
+      "Bauxite",
+      "Manganese"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 8.9902,
+    "labelLat": 2.333,
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "mapName": "Eq. Guinea",
+    "fullMapName": "Equatorial Guinea"
+  },
+  {
+    "id": "ERI",
+    "iso3": "ERI",
+    "name": "Eritrea",
+    "displayName": "Eritrea",
+    "aliases": [],
+    "governmentUrl": "https://data.eritrea.gov.er/",
+    "currentlyMined": [
+      "Gold",
+      "Silver",
+      "Copper",
+      "Zinc",
+      "Potash",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Feldspar",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 38.285566,
+    "labelLat": 15.787401,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Eritrea",
+    "fullMapName": "Eritrea"
+  },
+  {
+    "id": "EST",
+    "iso3": "EST",
+    "name": "Estonia",
+    "displayName": "Estonia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ee/",
+    "currentlyMined": [
+      "Oil Shale",
+      "Petroleum",
+      "Phosphorite",
+      "Peat",
+      "Clay"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Dolomite",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Oil Shale",
+      "Phosphorite"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 25.867126,
+    "labelLat": 58.724865,
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "mapName": "Estonia",
+    "fullMapName": "Estonia"
+  },
+  {
+    "id": "SWZ",
+    "iso3": "SWZ",
+    "name": "Eswatini (fmr. Swaziland)",
+    "displayName": "Eswatini (fmr. Swaziland)",
+    "aliases": [
+      "eSwatini",
+      "eSwatini"
+    ],
+    "governmentUrl": "https://data.gov.sz/",
+    "currentlyMined": [
+      "Diamonds",
+      "Coal",
+      "Asbestos"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Gold",
+      "Tin",
+      "Titanium",
+      "Vermiculite"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Metals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 31.467264,
+    "labelLat": -26.533676,
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "mapName": "eSwatini",
+    "fullMapName": "eSwatini"
+  },
+  {
+    "id": "ETH",
+    "iso3": "ETH",
+    "name": "Ethiopia",
+    "displayName": "Ethiopia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.et/",
+    "currentlyMined": [
+      "Gold",
+      "Copper",
+      "Potash",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Hydropower",
+      "Natural Gas",
+      "Iron Ore",
+      "Platinum"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Potash",
+      "Copper"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 39.0886,
+    "labelLat": 8.032795,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Ethiopia",
+    "fullMapName": "Ethiopia"
+  },
+  {
+    "id": "FJI",
+    "iso3": "FJI",
+    "name": "Fiji",
+    "displayName": "Fiji",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.fj/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Gold",
+      "Copper",
+      "Precious Stones"
+    ],
+    "potentialMinerals": [
+      "Rare Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 177.975427,
+    "labelLat": -17.826099,
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "mapName": "Fiji",
+    "fullMapName": "Fiji"
+  },
+  {
+    "id": "FIN",
+    "iso3": "FIN",
+    "name": "Finland",
+    "displayName": "Finland",
+    "aliases": [],
+    "governmentUrl": "https://www.avoindata.fi/",
+    "currentlyMined": [
+      "Chromite",
+      "Copper",
+      "Gold",
+      "Iron Ore",
+      "Nickel",
+      "Silver",
+      "Zinc",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Uranium",
+      "Clay",
+      "Feldspar"
+    ],
+    "potentialMinerals": [
+      "Nickel",
+      "Copper"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 27.276449,
+    "labelLat": 63.252361,
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "mapName": "Finland",
+    "fullMapName": "Finland"
+  },
+  {
+    "id": "FRA",
+    "iso3": "FRA",
+    "name": "France",
+    "displayName": "France",
+    "aliases": [],
+    "governmentUrl": "https://www.data.gouv.fr/",
+    "currentlyMined": [
+      "Bauxite",
+      "Coal (Historical)",
+      "Potash",
+      "Salt",
+      "Uranium",
+      "Feldspar",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Zinc",
+      "Lead",
+      "Gypsum",
+      "Kaolin"
+    ],
+    "potentialMinerals": [
+      "Rare Earths",
+      "Uranium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 2.552275,
+    "labelLat": 46.696113,
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "mapName": "France",
+    "fullMapName": "France"
+  },
+  {
+    "id": "GAB",
+    "iso3": "GAB",
+    "name": "Gabon",
+    "displayName": "Gabon",
+    "aliases": [],
+    "governmentUrl": "https://data.gabon.ga/",
+    "currentlyMined": [
+      "Petroleum",
+      "Manganese",
+      "Iron Ore",
+      "Gold",
+      "Uranium"
+    ],
+    "foundMinerals": [
+      "Diamonds",
+      "Copper",
+      "Zinc",
+      "Phosphates"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 11.835939,
+    "labelLat": -0.437739,
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "mapName": "Gabon",
+    "fullMapName": "Gabon"
+  },
+  {
+    "id": "GMB",
+    "iso3": "GMB",
+    "name": "Gambia",
+    "displayName": "Gambia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.gm/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Ilmenite",
+      "Salt",
+      "Phosphates",
+      "Clay"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -14.998318,
+    "labelLat": 13.641721,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Gambia",
+    "fullMapName": "Gambia"
+  },
+  {
+    "id": "GEO",
+    "iso3": "GEO",
+    "name": "Georgia",
+    "displayName": "Georgia",
+    "aliases": [],
+    "governmentUrl": "https://www.data.gov.ge/",
+    "currentlyMined": [
+      "Copper",
+      "Gold",
+      "Iron Ore",
+      "Manganese",
+      "Coal"
+    ],
+    "foundMinerals": [
+      "Zinc",
+      "Silver",
+      "Chromite",
+      "Rare Metals"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 43.735724,
+    "labelLat": 41.870087,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Georgia",
+    "fullMapName": "Georgia"
+  },
+  {
+    "id": "DEU",
+    "iso3": "DEU",
+    "name": "Germany",
+    "displayName": "Germany",
+    "aliases": [],
+    "governmentUrl": "https://www.govdata.de/",
+    "currentlyMined": [
+      "Coal (Historical)",
+      "Salt",
+      "Potash",
+      "Lignite",
+      "Clay"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Zinc",
+      "Lead",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Minerals (Limited)"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 9.678348,
+    "labelLat": 50.961733,
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "mapName": "Germany",
+    "fullMapName": "Germany"
+  },
+  {
+    "id": "GHA",
+    "iso3": "GHA",
+    "name": "Ghana",
+    "displayName": "Ghana",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.gh/",
+    "currentlyMined": [
+      "Gold",
+      "Bauxite",
+      "Diamonds",
+      "Manganese",
+      "Iron Ore"
+    ],
+    "foundMinerals": [
+      "Zinc",
+      "Copper",
+      "Limestone",
+      "Salt",
+      "Petroleum"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -1.036941,
+    "labelLat": 7.717639,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Ghana",
+    "fullMapName": "Ghana"
+  },
+  {
+    "id": "GRC",
+    "iso3": "GRC",
+    "name": "Greece",
+    "displayName": "Greece",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.gr/",
+    "currentlyMined": [
+      "Bauxite",
+      "Nickel",
+      "Chromite",
+      "Iron Ore",
+      "Magnesite",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Lead",
+      "Zinc",
+      "Silver",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Nickel",
+      "Copper"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 21.72568,
+    "labelLat": 39.492763,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "Greece",
+    "fullMapName": "Greece"
+  },
+  {
+    "id": "GRD",
+    "iso3": "GRD",
+    "name": "Grenada",
+    "displayName": "Grenada",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.gd/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Hydropower",
+      "Geothermal"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": -61.6060685,
+    "labelLat": 12.266282499999999,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Grenada"
+  },
+  {
+    "id": "GTM",
+    "iso3": "GTM",
+    "name": "Guatemala",
+    "displayName": "Guatemala",
+    "aliases": [],
+    "governmentUrl": "https://datos.gob.gt/",
+    "currentlyMined": [
+      "Antimony",
+      "Copper",
+      "Gold",
+      "Nickel",
+      "Zinc",
+      "Phosphates"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Molybdenum",
+      "Tin",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -90.497134,
+    "labelLat": 14.982133,
+    "continent": "North America",
+    "subregion": "Central America",
+    "mapName": "Guatemala",
+    "fullMapName": "Guatemala"
+  },
+  {
+    "id": "GIN",
+    "iso3": "GIN",
+    "name": "Guinea",
+    "displayName": "Guinea",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.gn/",
+    "currentlyMined": [
+      "Gold",
+      "Aluminum (Bauxite)",
+      "Iron Ore",
+      "Diamonds"
+    ],
+    "foundMinerals": [
+      "Graphite",
+      "Copper",
+      "Zinc",
+      "Rare Earths",
+      "Coal"
+    ],
+    "potentialMinerals": [
+      "Iron Ore",
+      "Bauxite"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -10.016402,
+    "labelLat": 10.618516,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Guinea",
+    "fullMapName": "Guinea"
+  },
+  {
+    "id": "GNB",
+    "iso3": "GNB",
+    "name": "Guinea-Bissau",
+    "displayName": "Guinea-Bissau",
+    "aliases": [],
+    "governmentUrl": "https://data.gw/",
+    "currentlyMined": [
+      "Aggregates",
+      "Phosphates (Limited)",
+      "Fish"
+    ],
+    "foundMinerals": [
+      "Bauxite",
+      "Gold",
+      "Minerals"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -14.52413,
+    "labelLat": 12.163712,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Guinea-Bissau",
+    "fullMapName": "Guinea-Bissau"
+  },
+  {
+    "id": "GUY",
+    "iso3": "GUY",
+    "name": "Guyana",
+    "displayName": "Guyana",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.gy/",
+    "currentlyMined": [
+      "Gold",
+      "Petroleum",
+      "Diamonds",
+      "Copper",
+      "Bauxite"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Manganese",
+      "Zinc",
+      "Rare Earths",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -58.942643,
+    "labelLat": 5.124317,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Guyana",
+    "fullMapName": "Guyana"
+  },
+  {
+    "id": "HTI",
+    "iso3": "HTI",
+    "name": "Haiti",
+    "displayName": "Haiti",
+    "aliases": [],
+    "governmentUrl": "https://data.haiti.gov.ht/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Gold",
+      "Rare Earths"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -72.224051,
+    "labelLat": 19.263784,
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "mapName": "Haiti",
+    "fullMapName": "Haiti"
+  },
+  {
+    "id": "VAT",
+    "iso3": "VAT",
+    "name": "Holy See",
+    "displayName": "Holy See",
+    "aliases": [
+      "Vatican"
+    ],
+    "governmentUrl": "https://www.vatican.va/",
+    "currentlyMined": [],
+    "foundMinerals": [],
+    "potentialMinerals": [],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 12.453374499999999,
+    "labelLat": 41.9033335,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Vatican"
+  },
+  {
+    "id": "HND",
+    "iso3": "HND",
+    "name": "Honduras",
+    "displayName": "Honduras",
+    "aliases": [],
+    "governmentUrl": "https://datos.gob.hn/",
+    "currentlyMined": [
+      "Gold",
+      "Silver",
+      "Copper",
+      "Zinc",
+      "Iron Ore",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Lead",
+      "Antimony",
+      "Molybdenum",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Silver"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -86.887604,
+    "labelLat": 14.794801,
+    "continent": "North America",
+    "subregion": "Central America",
+    "mapName": "Honduras",
+    "fullMapName": "Honduras"
+  },
+  {
+    "id": "HUN",
+    "iso3": "HUN",
+    "name": "Hungary",
+    "displayName": "Hungary",
+    "aliases": [],
+    "governmentUrl": "https://stat.gov.hu/",
+    "currentlyMined": [
+      "Bauxite",
+      "Coal",
+      "Natural Gas",
+      "Limestone",
+      "Clay"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Lead",
+      "Zinc",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Bauxite"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 19.447867,
+    "labelLat": 47.086841,
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "mapName": "Hungary",
+    "fullMapName": "Hungary"
+  },
+  {
+    "id": "ISL",
+    "iso3": "ISL",
+    "name": "Iceland",
+    "displayName": "Iceland",
+    "aliases": [],
+    "governmentUrl": "https://vefur.island.is/",
+    "currentlyMined": [
+      "Aggregates",
+      "Geothermal Energy (Heat)"
+    ],
+    "foundMinerals": [
+      "Aluminum (Smelted Imported)",
+      "Diatomite",
+      "Rare Earth Minerals"
+    ],
+    "potentialMinerals": [
+      "Geothermal Energy",
+      "Aluminum"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -18.673711,
+    "labelLat": 64.779286,
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "mapName": "Iceland",
+    "fullMapName": "Iceland"
+  },
+  {
+    "id": "IND",
+    "iso3": "IND",
+    "name": "India",
+    "displayName": "India",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.in/",
+    "currentlyMined": [
+      "Coal",
+      "Iron Ore",
+      "Bauxite",
+      "Chromite",
+      "Manganese",
+      "Mica",
+      "Zinc",
+      "Lead",
+      "Gold",
+      "Copper",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Uranium",
+      "Thorium",
+      "Titanium",
+      "Feldspar"
+    ],
+    "potentialMinerals": [
+      "Rare Earth Elements",
+      "Lithium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 79.358105,
+    "labelLat": 22.686852,
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "mapName": "India",
+    "fullMapName": "India"
+  },
+  {
+    "id": "IDN",
+    "iso3": "IDN",
+    "name": "Indonesia",
+    "displayName": "Indonesia",
+    "aliases": [],
+    "governmentUrl": "https://data.go.id/",
+    "currentlyMined": [
+      "Coal",
+      "Copper",
+      "Gold",
+      "Nickel",
+      "Tin",
+      "Cobalt",
+      "Bauxite",
+      "Iron Ore",
+      "Silver",
+      "Natural Gas"
+    ],
+    "foundMinerals": [
+      "Petroleum",
+      "Phosphates",
+      "Rare Earths",
+      "Uranium",
+      "Diamonds"
+    ],
+    "potentialMinerals": [
+      "Nickel",
+      "Cobalt",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 101.892949,
+    "labelLat": -0.954404,
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "mapName": "Indonesia",
+    "fullMapName": "Indonesia"
+  },
+  {
+    "id": "IRN",
+    "iso3": "IRN",
+    "name": "Iran",
+    "displayName": "Iran",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ir/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Iron Ore",
+      "Copper",
+      "Chromium",
+      "Zinc",
+      "Lead",
+      "Manganese"
+    ],
+    "foundMinerals": [
+      "Uranium",
+      "Molybdenum",
+      "Cobalt",
+      "Rare Earths",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 54.931495,
+    "labelLat": 32.166225,
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "mapName": "Iran",
+    "fullMapName": "Iran"
+  },
+  {
+    "id": "IRQ",
+    "iso3": "IRQ",
+    "name": "Iraq",
+    "displayName": "Iraq",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.iq/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Sulfur",
+      "Phosphates"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Gypsum",
+      "Rare Earths",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 43.26181,
+    "labelLat": 33.09403,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Iraq",
+    "fullMapName": "Iraq"
+  },
+  {
+    "id": "IRL",
+    "iso3": "IRL",
+    "name": "Ireland",
+    "displayName": "Ireland",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ie/",
+    "currentlyMined": [
+      "Zinc",
+      "Lead",
+      "Copper",
+      "Silver",
+      "Barite",
+      "Dolomite",
+      "Gypsum"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Natural Gas",
+      "Peat",
+      "Graphite"
+    ],
+    "potentialMinerals": [
+      "Zinc",
+      "Copper"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -7.798588,
+    "labelLat": 53.078726,
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "mapName": "Ireland",
+    "fullMapName": "Ireland"
+  },
+  {
+    "id": "ISR",
+    "iso3": "ISR",
+    "name": "Israel",
+    "displayName": "Israel",
+    "aliases": [],
+    "governmentUrl": "https://info.data.gov.il/",
+    "currentlyMined": [
+      "Phosphates",
+      "Potash",
+      "Magnesium",
+      "Salt",
+      "Bromine",
+      "Clay"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Copper",
+      "Gold",
+      "Rare Earths",
+      "Iron Ore"
+    ],
+    "potentialMinerals": [
+      "Potash",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 34.847915,
+    "labelLat": 30.911148,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Israel",
+    "fullMapName": "Israel"
+  },
+  {
+    "id": "ITA",
+    "iso3": "ITA",
+    "name": "Italy",
+    "displayName": "Italy",
+    "aliases": [],
+    "governmentUrl": "https://www.dati.gov.it/",
+    "currentlyMined": [
+      "Marble",
+      "Feldspar",
+      "Limestone",
+      "Salt",
+      "Gypsum",
+      "Baryte",
+      "Pyrite"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Zinc",
+      "Lead",
+      "Coal",
+      "Geothermal"
+    ],
+    "potentialMinerals": [
+      "Marble",
+      "Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 11.076907,
+    "labelLat": 44.732482,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "Italy",
+    "fullMapName": "Italy"
+  },
+  {
+    "id": "JAM",
+    "iso3": "JAM",
+    "name": "Jamaica",
+    "displayName": "Jamaica",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.jm/",
+    "currentlyMined": [
+      "Bauxite",
+      "Gypsum",
+      "Limestone",
+      "Aggregates"
+    ],
+    "foundMinerals": [
+      "Salt",
+      "Phosphates",
+      "Petroleum (Limited)"
+    ],
+    "potentialMinerals": [
+      "Bauxite",
+      "Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -77.318767,
+    "labelLat": 18.137124,
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "mapName": "Jamaica",
+    "fullMapName": "Jamaica"
+  },
+  {
+    "id": "JPN",
+    "iso3": "JPN",
+    "name": "Japan",
+    "displayName": "Japan",
+    "aliases": [],
+    "governmentUrl": "https://www.data.go.jp/",
+    "currentlyMined": [
+      "Coal",
+      "Copper",
+      "Gold",
+      "Zinc",
+      "Lead",
+      "Silver",
+      "Limestone",
+      "Clay",
+      "Dolomite"
+    ],
+    "foundMinerals": [
+      "Natural Gas",
+      "Chromite",
+      "Manganese",
+      "Rare Earths",
+      "Geothermal"
+    ],
+    "potentialMinerals": [
+      "Rare Earths",
+      "Geothermal"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 138.44217,
+    "labelLat": 36.142538,
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "mapName": "Japan",
+    "fullMapName": "Japan"
+  },
+  {
+    "id": "JOR",
+    "iso3": "JOR",
+    "name": "Jordan",
+    "displayName": "Jordan",
+    "aliases": [],
+    "governmentUrl": "https://portal.jordan.gov.jo/",
+    "currentlyMined": [
+      "Phosphates",
+      "Potash",
+      "Salt",
+      "Bromide",
+      "Dead Sea Minerals"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Iron Ore",
+      "Zinc",
+      "Lead",
+      "Uranium",
+      "Manganese"
+    ],
+    "potentialMinerals": [
+      "Potash",
+      "Phosphates"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 36.375991,
+    "labelLat": 30.805025,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Jordan",
+    "fullMapName": "Jordan"
+  },
+  {
+    "id": "KAZ",
+    "iso3": "KAZ",
+    "name": "Kazakhstan",
+    "displayName": "Kazakhstan",
+    "aliases": [],
+    "governmentUrl": "https://data.egov.kz/",
+    "currentlyMined": [
+      "Uranium",
+      "Iron Ore",
+      "Copper",
+      "Coal",
+      "Lead",
+      "Zinc",
+      "Aluminum",
+      "Gold",
+      "Silver"
+    ],
+    "foundMinerals": [
+      "Manganese",
+      "Chromium",
+      "Molybdenum",
+      "Rare Earths",
+      "Oil",
+      "Gas"
+    ],
+    "potentialMinerals": [
+      "Uranium",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 68.685548,
+    "labelLat": 49.054149,
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "mapName": "Kazakhstan",
+    "fullMapName": "Kazakhstan"
+  },
+  {
+    "id": "KEN",
+    "iso3": "KEN",
+    "name": "Kenya",
+    "displayName": "Kenya",
+    "aliases": [],
+    "governmentUrl": "https://data.go.ke/",
+    "currentlyMined": [
+      "Gold",
+      "Soda Ash",
+      "Titanium",
+      "Salt",
+      "Gemstones",
+      "Limestone",
+      "Coal"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Iron Ore",
+      "Zinc",
+      "Rare Earths",
+      "Petroleum",
+      "Natural Gas"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 37.907632,
+    "labelLat": 0.549043,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Kenya",
+    "fullMapName": "Kenya"
+  },
+  {
+    "id": "KIR",
+    "iso3": "KIR",
+    "name": "Kiribati",
+    "displayName": "Kiribati",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ki/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Phosphates (Historical)",
+      "Fish"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 1.1537579999999963,
+    "labelLat": -3.369012,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Kiribati"
+  },
+  {
+    "id": "KWT",
+    "iso3": "KWT",
+    "name": "Kuwait",
+    "displayName": "Kuwait",
+    "aliases": [],
+    "governmentUrl": "https://e.gov.kw/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Sulfur",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Gypsum"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 47.313999,
+    "labelLat": 29.413628,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Kuwait",
+    "fullMapName": "Kuwait"
+  },
+  {
+    "id": "KGZ",
+    "iso3": "KGZ",
+    "name": "Kyrgyzstan",
+    "displayName": "Kyrgyzstan",
+    "aliases": [],
+    "governmentUrl": "https://www.stat.gov.kg/",
+    "currentlyMined": [
+      "Gold",
+      "Antimony",
+      "Mercury",
+      "Coal",
+      "Lead",
+      "Zinc",
+      "Bismuth"
+    ],
+    "foundMinerals": [
+      "Uranium",
+      "Rare Earths",
+      "Tin",
+      "Tungsten",
+      "Molybdenum"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 74.532637,
+    "labelLat": 41.66854,
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "mapName": "Kyrgyzstan",
+    "fullMapName": "Kyrgyzstan"
+  },
+  {
+    "id": "LAO",
+    "iso3": "LAO",
+    "name": "Laos",
+    "displayName": "Laos",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.la/",
+    "currentlyMined": [
+      "Tin",
+      "Copper",
+      "Gold",
+      "Coal",
+      "Gypsum",
+      "Potash"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Rare Earths",
+      "Phosphates",
+      "Bauxite",
+      "Silver"
+    ],
+    "potentialMinerals": [
+      "Tin",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 102.533912,
+    "labelLat": 19.431821,
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "mapName": "Laos",
+    "fullMapName": "Laos"
+  },
+  {
+    "id": "LVA",
+    "iso3": "LVA",
+    "name": "Latvia",
+    "displayName": "Latvia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.lv/",
+    "currentlyMined": [
+      "Dolomite",
+      "Limestone",
+      "Peat",
+      "Oil",
+      "Clay"
+    ],
+    "foundMinerals": [
+      "Mineral Resources (Limited)",
+      "Natural Gas"
+    ],
+    "potentialMinerals": [
+      "Dolomite",
+      "Peat"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 25.458723,
+    "labelLat": 57.066872,
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "mapName": "Latvia",
+    "fullMapName": "Latvia"
+  },
+  {
+    "id": "LBN",
+    "iso3": "LBN",
+    "name": "Lebanon",
+    "displayName": "Lebanon",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.lb/",
+    "currentlyMined": [
+      "Limestone",
+      "Marble",
+      "Aggregates"
+    ],
+    "foundMinerals": [
+      "Salt",
+      "Phosphates",
+      "Iron Ore",
+      "Copper"
+    ],
+    "potentialMinerals": [
+      "Marble",
+      "Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 35.992892,
+    "labelLat": 34.133368,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Lebanon",
+    "fullMapName": "Lebanon"
+  },
+  {
+    "id": "LSO",
+    "iso3": "LSO",
+    "name": "Lesotho",
+    "displayName": "Lesotho",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ls/",
+    "currentlyMined": [
+      "Diamonds",
+      "Aggregates"
+    ],
+    "foundMinerals": [
+      "Water (Hydropower)",
+      "Iron Ore",
+      "Copper",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Diamonds",
+      "Rare Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 28.246639,
+    "labelLat": -29.480158,
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "mapName": "Lesotho",
+    "fullMapName": "Lesotho"
+  },
+  {
+    "id": "LBR",
+    "iso3": "LBR",
+    "name": "Liberia",
+    "displayName": "Liberia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.lr/",
+    "currentlyMined": [
+      "Iron Ore",
+      "Diamonds",
+      "Gold",
+      "Timber",
+      "Aggregates"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Zinc",
+      "Rare Earths",
+      "Platinum",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Iron Ore",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -9.460379,
+    "labelLat": 6.447177,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Liberia",
+    "fullMapName": "Liberia"
+  },
+  {
+    "id": "LBY",
+    "iso3": "LBY",
+    "name": "Libya",
+    "displayName": "Libya",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ly/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Gypsum"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Phosphates",
+      "Salt",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 18.011015,
+    "labelLat": 26.638944,
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "mapName": "Libya",
+    "fullMapName": "Libya"
+  },
+  {
+    "id": "LIE",
+    "iso3": "LIE",
+    "name": "Liechtenstein",
+    "displayName": "Liechtenstein",
+    "aliases": [],
+    "governmentUrl": "https://data.liechtenstein.li/",
+    "currentlyMined": [
+      "Minerals (Limited)",
+      "Hydropower"
+    ],
+    "foundMinerals": [],
+    "potentialMinerals": [
+      "Hydroelectric Energy"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 9.5458045,
+    "labelLat": 47.1576005,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Liechtenstein"
+  },
+  {
+    "id": "LTU",
+    "iso3": "LTU",
+    "name": "Lithuania",
+    "displayName": "Lithuania",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.lt/",
+    "currentlyMined": [
+      "Peat",
+      "Clay",
+      "Limestone",
+      "Dolomite",
+      "Sand",
+      "Gravel"
+    ],
+    "foundMinerals": [
+      "Oil",
+      "Natural Gas",
+      "Amber",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Peat",
+      "Oil"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 24.089932,
+    "labelLat": 55.103703,
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "mapName": "Lithuania",
+    "fullMapName": "Lithuania"
+  },
+  {
+    "id": "LUX",
+    "iso3": "LUX",
+    "name": "Luxembourg",
+    "displayName": "Luxembourg",
+    "aliases": [],
+    "governmentUrl": "https://data.public.lu/",
+    "currentlyMined": [
+      "Construction Materials",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Iron Ore (Historical)",
+      "Slate",
+      "Limestone"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 6.07762,
+    "labelLat": 49.733732,
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "mapName": "Luxembourg",
+    "fullMapName": "Luxembourg"
+  },
+  {
+    "id": "MDG",
+    "iso3": "MDG",
+    "name": "Madagascar",
+    "displayName": "Madagascar",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.mg/",
+    "currentlyMined": [
+      "Gold",
+      "Chromite",
+      "Emeralds",
+      "Graphite",
+      "Coal",
+      "Sapphires",
+      "Rubies"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Nickel",
+      "Rare Earths",
+      "Bauxite"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Graphite"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 46.704241,
+    "labelLat": -18.628288,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Madagascar",
+    "fullMapName": "Madagascar"
+  },
+  {
+    "id": "MWI",
+    "iso3": "MWI",
+    "name": "Malawi",
+    "displayName": "Malawi",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.mw/",
+    "currentlyMined": [
+      "Coal (Unexploited)",
+      "Limestone",
+      "Uranium (Unexploited)",
+      "Bauxite (Unexploited)"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Phosphates",
+      "Clay",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Uranium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 33.608082,
+    "labelLat": -13.386737,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Malawi",
+    "fullMapName": "Malawi"
+  },
+  {
+    "id": "MYS",
+    "iso3": "MYS",
+    "name": "Malaysia",
+    "displayName": "Malaysia",
+    "aliases": [],
+    "governmentUrl": "https://www.data.gov.my/",
+    "currentlyMined": [
+      "Tin",
+      "Copper",
+      "Gold",
+      "Bauxite",
+      "Iron Ore",
+      "Coal",
+      "Natural Gas",
+      "Petroleum"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Diamonds",
+      "Chromite",
+      "Molybdenum"
+    ],
+    "potentialMinerals": [
+      "Tin",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 113.83708,
+    "labelLat": 2.528667,
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "mapName": "Malaysia",
+    "fullMapName": "Malaysia"
+  },
+  {
+    "id": "MDV",
+    "iso3": "MDV",
+    "name": "Maldives",
+    "displayName": "Maldives",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.mv/",
+    "currentlyMined": [
+      "Minerals (Very Limited)"
+    ],
+    "foundMinerals": [
+      "Fish",
+      "Aggregates"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 73.21900450000001,
+    "labelLat": 3.2093365,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Maldives"
+  },
+  {
+    "id": "MLI",
+    "iso3": "MLI",
+    "name": "Mali",
+    "displayName": "Mali",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ml/",
+    "currentlyMined": [
+      "Gold",
+      "Phosphates",
+      "Granite",
+      "Diamonds",
+      "Iron Ore",
+      "Copper",
+      "Bauxite"
+    ],
+    "foundMinerals": [
+      "Manganese",
+      "Lithium",
+      "Rare Earths",
+      "Uranium",
+      "Coal"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -2.038455,
+    "labelLat": 18.692713,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Mali",
+    "fullMapName": "Mali"
+  },
+  {
+    "id": "MLT",
+    "iso3": "MLT",
+    "name": "Malta",
+    "displayName": "Malta",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.mt/",
+    "currentlyMined": [
+      "Limestone",
+      "Clay",
+      "Salt",
+      "Aggregates"
+    ],
+    "foundMinerals": [
+      "Globigerina Limestone",
+      "Dolomite",
+      "Rare Minerals"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 14.375376500000002,
+    "labelLat": 35.9384015,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Malta"
+  },
+  {
+    "id": "MHL",
+    "iso3": "MHL",
+    "name": "Marshall Islands",
+    "displayName": "Marshall Islands",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.mh/",
+    "currentlyMined": [
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Phosphates (Historical)",
+      "Aggregates"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 168.65601650000002,
+    "labelLat": 9.592149,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Marshall Islands"
+  },
+  {
+    "id": "MRT",
+    "iso3": "MRT",
+    "name": "Mauritania",
+    "displayName": "Mauritania",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.mr/",
+    "currentlyMined": [
+      "Gold",
+      "Iron Ore",
+      "Copper",
+      "Diamonds",
+      "Gypsum",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Phosphates",
+      "Bauxite",
+      "Uranium",
+      "Rare Earths",
+      "Oil",
+      "Gas"
+    ],
+    "potentialMinerals": [
+      "Iron Ore",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -9.740299,
+    "labelLat": 19.587062,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Mauritania",
+    "fullMapName": "Mauritania"
+  },
+  {
+    "id": "MUS",
+    "iso3": "MUS",
+    "name": "Mauritius",
+    "displayName": "Mauritius",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.mu/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Sugar (Agricultural)",
+      "Petroleum (Limited)"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 60.009044,
+    "labelLat": -15.420627499999998,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Mauritius"
+  },
+  {
+    "id": "MEX",
+    "iso3": "MEX",
+    "name": "Mexico",
+    "displayName": "Mexico",
+    "aliases": [],
+    "governmentUrl": "https://datos.gob.mx/",
+    "currentlyMined": [
+      "Silver",
+      "Gold",
+      "Copper",
+      "Lead",
+      "Zinc",
+      "Molybdenum",
+      "Coal",
+      "Iron Ore",
+      "Petroleum",
+      "Natural Gas"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Uranium",
+      "Graphite",
+      "Diamonds",
+      "Tellurium"
+    ],
+    "potentialMinerals": [
+      "Silver",
+      "Gold",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -102.289448,
+    "labelLat": 23.919988,
+    "continent": "North America",
+    "subregion": "Central America",
+    "mapName": "Mexico",
+    "fullMapName": "Mexico"
+  },
+  {
+    "id": "FSM",
+    "iso3": "FSM",
+    "name": "Micronesia",
+    "displayName": "Micronesia",
+    "aliases": [
+      "Federated States of Micronesia"
+    ],
+    "governmentUrl": "https://data.fm/",
+    "currentlyMined": [
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Phosphates (Historical)",
+      "Aggregates"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 150.5551865,
+    "labelLat": 5.346869,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Federated States of Micronesia"
+  },
+  {
+    "id": "MDA",
+    "iso3": "MDA",
+    "name": "Moldova",
+    "displayName": "Moldova",
+    "aliases": [],
+    "governmentUrl": "https://data.md/",
+    "currentlyMined": [
+      "Lignite",
+      "Gypsum",
+      "Limestone",
+      "Phosphorites",
+      "Clay"
+    ],
+    "foundMinerals": [
+      "Arable Land",
+      "Peat",
+      "Salt",
+      "Natural Gas (Limited)"
+    ],
+    "potentialMinerals": [
+      "Lignite",
+      "Clay"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 28.487904,
+    "labelLat": 47.434999,
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "mapName": "Moldova",
+    "fullMapName": "Moldova"
+  },
+  {
+    "id": "MCO",
+    "iso3": "MCO",
+    "name": "Monaco",
+    "displayName": "Monaco",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.mc/",
+    "currentlyMined": [],
+    "foundMinerals": [],
+    "potentialMinerals": [],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 7.4016020000000005,
+    "labelLat": 43.740737499999994,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Monaco"
+  },
+  {
+    "id": "MNG",
+    "iso3": "MNG",
+    "name": "Mongolia",
+    "displayName": "Mongolia",
+    "aliases": [],
+    "governmentUrl": "https://data.mn/",
+    "currentlyMined": [
+      "Coal",
+      "Copper",
+      "Molybdenum",
+      "Gold",
+      "Fluorspar",
+      "Iron",
+      "Nickel",
+      "Phosphates",
+      "Silver",
+      "Tin",
+      "Tungsten",
+      "Zinc"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Uranium",
+      "Oil",
+      "Lithium",
+      "Rare Metals"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Coal",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 104.150405,
+    "labelLat": 45.997488,
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "mapName": "Mongolia",
+    "fullMapName": "Mongolia"
+  },
+  {
+    "id": "MNE",
+    "iso3": "MNE",
+    "name": "Montenegro",
+    "displayName": "Montenegro",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.me/",
+    "currentlyMined": [
+      "Coal",
+      "Bauxite",
+      "Iron Ore",
+      "Lead",
+      "Zinc"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Silver",
+      "Chromite",
+      "Manganese"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Metals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 19.143727,
+    "labelLat": 42.803101,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "Montenegro",
+    "fullMapName": "Montenegro"
+  },
+  {
+    "id": "MAR",
+    "iso3": "MAR",
+    "name": "Morocco",
+    "displayName": "Morocco",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ma/",
+    "currentlyMined": [
+      "Phosphates",
+      "Zinc",
+      "Lead",
+      "Copper",
+      "Molybdenum",
+      "Salt",
+      "Gypsum",
+      "Iron Ore"
+    ],
+    "foundMinerals": [
+      "Silver",
+      "Gold",
+      "Fluorite",
+      "Rare Earths",
+      "Graphite",
+      "Cobalt"
+    ],
+    "potentialMinerals": [
+      "Phosphates",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -7.187296,
+    "labelLat": 31.650723,
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "mapName": "Morocco",
+    "fullMapName": "Morocco"
+  },
+  {
+    "id": "MOZ",
+    "iso3": "MOZ",
+    "name": "Mozambique",
+    "displayName": "Mozambique",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.mz/",
+    "currentlyMined": [
+      "Coal",
+      "Natural Gas",
+      "Titanium",
+      "Iron Ore",
+      "Bentonite"
+    ],
+    "foundMinerals": [
+      "Gold",
+      "Copper",
+      "Rare Earths",
+      "Diamonds",
+      "Aluminum",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Gas",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 37.83789,
+    "labelLat": -13.94323,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Mozambique",
+    "fullMapName": "Mozambique"
+  },
+  {
+    "id": "MMR",
+    "iso3": "MMR",
+    "name": "Myanmar (formerly Burma)",
+    "displayName": "Myanmar (formerly Burma)",
+    "aliases": [
+      "Myanmar",
+      "Myanmar"
+    ],
+    "governmentUrl": "https://data.gov.mm/",
+    "currentlyMined": [
+      "Copper",
+      "Tin",
+      "Nickel",
+      "Gold",
+      "Iron Ore",
+      "Coal",
+      "Limestone",
+      "Jade"
+    ],
+    "foundMinerals": [
+      "Tungsten",
+      "Molybdenum",
+      "Rare Earths",
+      "Rubies",
+      "Sapphires",
+      "Natural Gas"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Tin"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 95.804497,
+    "labelLat": 21.573855,
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "mapName": "Myanmar",
+    "fullMapName": "Myanmar"
+  },
+  {
+    "id": "NAM",
+    "iso3": "NAM",
+    "name": "Namibia",
+    "displayName": "Namibia",
+    "aliases": [],
+    "governmentUrl": "https://nsa.org.na/",
+    "currentlyMined": [
+      "Diamonds",
+      "Uranium",
+      "Phosphates",
+      "Copper",
+      "Coal",
+      "Salt",
+      "Lithium"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Gold",
+      "Zinc",
+      "Rare Metals",
+      "Iron Ore"
+    ],
+    "potentialMinerals": [
+      "Uranium",
+      "Lithium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 17.108166,
+    "labelLat": -20.575298,
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "mapName": "Namibia",
+    "fullMapName": "Namibia"
+  },
+  {
+    "id": "NRU",
+    "iso3": "NRU",
+    "name": "Nauru",
+    "displayName": "Nauru",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.nr/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Very Limited)"
+    ],
+    "foundMinerals": [
+      "Phosphates (Historical)",
+      "Guano"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 166.932628,
+    "labelLat": -0.521132,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Nauru"
+  },
+  {
+    "id": "NPL",
+    "iso3": "NPL",
+    "name": "Nepal",
+    "displayName": "Nepal",
+    "aliases": [],
+    "governmentUrl": "http://nationaldata.gov.np/",
+    "currentlyMined": [
+      "Limestone",
+      "Coal",
+      "Talc",
+      "Copper",
+      "Iron Ore",
+      "Mica"
+    ],
+    "foundMinerals": [
+      "Gold",
+      "Silver",
+      "Rare Earths",
+      "Zinc",
+      "Lead",
+      "Hydropower"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Coal"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 83.639914,
+    "labelLat": 28.297925,
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "mapName": "Nepal",
+    "fullMapName": "Nepal"
+  },
+  {
+    "id": "NLD",
+    "iso3": "NLD",
+    "name": "Netherlands",
+    "displayName": "Netherlands",
+    "aliases": [],
+    "governmentUrl": "https://data.overheid.nl/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Salt",
+      "Aggregates",
+      "Clay"
+    ],
+    "foundMinerals": [
+      "Peat",
+      "Chalk",
+      "Limestone",
+      "Iron Ore (Historical)"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 5.61144,
+    "labelLat": 52.422211,
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "mapName": "Netherlands",
+    "fullMapName": "Netherlands"
+  },
+  {
+    "id": "NZL",
+    "iso3": "NZL",
+    "name": "New Zealand",
+    "displayName": "New Zealand",
+    "aliases": [],
+    "governmentUrl": "https://www.data.govt.nz/",
+    "currentlyMined": [
+      "Gold",
+      "Silver",
+      "Coal",
+      "Iron Ore",
+      "Limestone",
+      "Diatomite",
+      "Pumice"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Zinc",
+      "Lead",
+      "Rare Earths",
+      "Geothermal"
+    ],
+    "potentialMinerals": [
+      "Rare Earths",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 172.787,
+    "labelLat": -39.759,
+    "continent": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "mapName": "New Zealand",
+    "fullMapName": "New Zealand"
+  },
+  {
+    "id": "NIC",
+    "iso3": "NIC",
+    "name": "Nicaragua",
+    "displayName": "Nicaragua",
+    "aliases": [],
+    "governmentUrl": "https://datos.gob.ni/",
+    "currentlyMined": [
+      "Gold",
+      "Silver",
+      "Copper",
+      "Zinc",
+      "Aggregates",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Molybdenum",
+      "Salt",
+      "Petroleum"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Silver"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -85.069347,
+    "labelLat": 12.670697,
+    "continent": "North America",
+    "subregion": "Central America",
+    "mapName": "Nicaragua",
+    "fullMapName": "Nicaragua"
+  },
+  {
+    "id": "NER",
+    "iso3": "NER",
+    "name": "Niger",
+    "displayName": "Niger",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ne/",
+    "currentlyMined": [
+      "Uranium",
+      "Gold",
+      "Coal",
+      "Tin",
+      "Phosphates",
+      "Salt",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Rare Earths",
+      "Bauxite",
+      "Oil"
+    ],
+    "potentialMinerals": [
+      "Uranium",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 9.504356,
+    "labelLat": 17.446195,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Niger",
+    "fullMapName": "Niger"
+  },
+  {
+    "id": "NGA",
+    "iso3": "NGA",
+    "name": "Nigeria",
+    "displayName": "Nigeria",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ng/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Coal",
+      "Tin",
+      "Columbite",
+      "Limestone",
+      "Lead",
+      "Zinc"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Niobium",
+      "Rare Earths",
+      "Gold",
+      "Diamonds"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 7.50322,
+    "labelLat": 9.439799,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Nigeria",
+    "fullMapName": "Nigeria"
+  },
+  {
+    "id": "PRK",
+    "iso3": "PRK",
+    "name": "North Korea",
+    "displayName": "North Korea",
+    "aliases": [],
+    "governmentUrl": "https://data.kp/",
+    "currentlyMined": [
+      "Coal",
+      "Iron Ore",
+      "Copper",
+      "Zinc",
+      "Lead",
+      "Gold",
+      "Magnesite",
+      "Fluorspar"
+    ],
+    "foundMinerals": [
+      "Molybdenum",
+      "Rare Earths",
+      "Tungsten",
+      "Uranium",
+      "Phosphates"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 126.444516,
+    "labelLat": 39.885252,
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "mapName": "North Korea",
+    "fullMapName": "North Korea"
+  },
+  {
+    "id": "MKD",
+    "iso3": "MKD",
+    "name": "North Macedonia",
+    "displayName": "North Macedonia",
+    "aliases": [],
+    "governmentUrl": "https://data.mk/",
+    "currentlyMined": [
+      "Coal",
+      "Iron Ore",
+      "Copper",
+      "Zinc",
+      "Lead",
+      "Chromite",
+      "Nickel"
+    ],
+    "foundMinerals": [
+      "Molybdenum",
+      "Gold",
+      "Silver",
+      "Manganese",
+      "Gypsum"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Metals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 21.555839,
+    "labelLat": 41.558223,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "North Macedonia",
+    "fullMapName": "North Macedonia"
+  },
+  {
+    "id": "NOR",
+    "iso3": "NOR",
+    "name": "Norway",
+    "displayName": "Norway",
+    "aliases": [],
+    "governmentUrl": "https://data.norge.no/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Coal (Historical)",
+      "Iron Ore",
+      "Zinc",
+      "Lead",
+      "Copper",
+      "Gold",
+      "Silver",
+      "Titanium"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Molybdenum",
+      "Uranium",
+      "Feldspar",
+      "Phosphates"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 9.679975,
+    "labelLat": 61.357092,
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "mapName": "Norway",
+    "fullMapName": "Norway"
+  },
+  {
+    "id": "OMN",
+    "iso3": "OMN",
+    "name": "Oman",
+    "displayName": "Oman",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.om/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Copper",
+      "Chrome",
+      "Salt",
+      "Aggregates"
+    ],
+    "foundMinerals": [
+      "Limestone",
+      "Gypsum",
+      "Marble",
+      "Rare Earths",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 57.336553,
+    "labelLat": 22.120427,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Oman",
+    "fullMapName": "Oman"
+  },
+  {
+    "id": "PAK",
+    "iso3": "PAK",
+    "name": "Pakistan",
+    "displayName": "Pakistan",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.pk/",
+    "currentlyMined": [
+      "Coal",
+      "Chromite",
+      "Gold",
+      "Copper",
+      "Iron Ore",
+      "Gypsum",
+      "Salt",
+      "Limestone",
+      "Marble"
+    ],
+    "foundMinerals": [
+      "Uranium",
+      "Rare Earths",
+      "Bauxite",
+      "Manganese",
+      "Zinc",
+      "Lead"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 68.545632,
+    "labelLat": 29.328389,
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "mapName": "Pakistan",
+    "fullMapName": "Pakistan"
+  },
+  {
+    "id": "PLW",
+    "iso3": "PLW",
+    "name": "Palau",
+    "displayName": "Palau",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.pw/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Fish",
+      "Phosphates (Historical)"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 132.9292285,
+    "labelLat": 5.52283,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Palau"
+  },
+  {
+    "id": "PSE",
+    "iso3": "PSE",
+    "name": "Palestine State",
+    "displayName": "Palestine State",
+    "aliases": [
+      "Palestine",
+      "Palestine"
+    ],
+    "governmentUrl": "http://opendata.ps/",
+    "currentlyMined": [
+      "Aggregates (Limited)",
+      "Phosphates",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Rare Minerals",
+      "Clay",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Phosphates",
+      "Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 35.291341,
+    "labelLat": 32.047431,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Palestine",
+    "fullMapName": "Palestine"
+  },
+  {
+    "id": "PAN",
+    "iso3": "PAN",
+    "name": "Panama",
+    "displayName": "Panama",
+    "aliases": [],
+    "governmentUrl": "https://www.datosabiertos.gob.pa/",
+    "currentlyMined": [
+      "Copper",
+      "Gold",
+      "Iron Ore",
+      "Hydropower"
+    ],
+    "foundMinerals": [
+      "Zinc",
+      "Silver",
+      "Molybdenum",
+      "Petroleum",
+      "Rare Earths"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -80.352106,
+    "labelLat": 8.72198,
+    "continent": "North America",
+    "subregion": "Central America",
+    "mapName": "Panama",
+    "fullMapName": "Panama"
+  },
+  {
+    "id": "PNG",
+    "iso3": "PNG",
+    "name": "Papua New Guinea",
+    "displayName": "Papua New Guinea",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.pg/",
+    "currentlyMined": [
+      "Gold",
+      "Copper",
+      "Silver",
+      "Nickel",
+      "Coal",
+      "Petroleum",
+      "Natural Gas",
+      "Cobalt"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Chromium",
+      "Tin",
+      "Diamonds",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Copper"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 143.910216,
+    "labelLat": -5.695285,
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "mapName": "Papua New Guinea",
+    "fullMapName": "Papua New Guinea"
+  },
+  {
+    "id": "PRY",
+    "iso3": "PRY",
+    "name": "Paraguay",
+    "displayName": "Paraguay",
+    "aliases": [],
+    "governmentUrl": "http://datos.gov.py/",
+    "currentlyMined": [
+      "Limestone",
+      "Clay",
+      "Aggregates",
+      "Hydropower"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Titanium",
+      "Manganese",
+      "Mica",
+      "Rare Metals"
+    ],
+    "potentialMinerals": [
+      "Hydroelectric Energy"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -60.146394,
+    "labelLat": -21.674509,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Paraguay",
+    "fullMapName": "Paraguay"
+  },
+  {
+    "id": "PER",
+    "iso3": "PER",
+    "name": "Peru",
+    "displayName": "Peru",
+    "aliases": [],
+    "governmentUrl": "https://www.datosabiertos.gob.pe/",
+    "currentlyMined": [
+      "Copper",
+      "Gold",
+      "Silver",
+      "Zinc",
+      "Lead",
+      "Iron Ore",
+      "Molybdenum",
+      "Coal",
+      "Natural Gas",
+      "Petroleum"
+    ],
+    "foundMinerals": [
+      "Phosphates",
+      "Potash",
+      "Rare Earths",
+      "Cobalt",
+      "Lithium"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Gold",
+      "Lithium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -72.90016,
+    "labelLat": -12.976679,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Peru",
+    "fullMapName": "Peru"
+  },
+  {
+    "id": "PHL",
+    "iso3": "PHL",
+    "name": "Philippines",
+    "displayName": "Philippines",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ph/",
+    "currentlyMined": [
+      "Copper",
+      "Gold",
+      "Nickel",
+      "Coal",
+      "Iron Ore",
+      "Chromite",
+      "Silver",
+      "Cobalt"
+    ],
+    "foundMinerals": [
+      "Petroleum",
+      "Natural Gas",
+      "Rare Earths",
+      "Diamonds",
+      "Manganese"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Nickel"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 122.465,
+    "labelLat": 11.198,
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "mapName": "Philippines",
+    "fullMapName": "Philippines"
+  },
+  {
+    "id": "POL",
+    "iso3": "POL",
+    "name": "Poland",
+    "displayName": "Poland",
+    "aliases": [],
+    "governmentUrl": "https://stat.gov.pl/",
+    "currentlyMined": [
+      "Coal (Hard and Soft)",
+      "Copper",
+      "Sulfur",
+      "Silver",
+      "Phosphates",
+      "Limestone",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Zinc",
+      "Lead",
+      "Iron Ore",
+      "Uranium",
+      "Rare Earths",
+      "Clay"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Copper"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 19.490468,
+    "labelLat": 51.990316,
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "mapName": "Poland",
+    "fullMapName": "Poland"
+  },
+  {
+    "id": "PRT",
+    "iso3": "PRT",
+    "name": "Portugal",
+    "displayName": "Portugal",
+    "aliases": [],
+    "governmentUrl": "https://dados.gov.pt/",
+    "currentlyMined": [
+      "Tungsten",
+      "Tin",
+      "Copper",
+      "Gold",
+      "Zinc",
+      "Lead",
+      "Feldspar",
+      "Lithium (Recent)"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Silver",
+      "Rare Earths",
+      "Clay",
+      "Marble",
+      "Slate"
+    ],
+    "potentialMinerals": [
+      "Tungsten",
+      "Lithium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -8.271754,
+    "labelLat": 39.606675,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "Portugal",
+    "fullMapName": "Portugal"
+  },
+  {
+    "id": "QAT",
+    "iso3": "QAT",
+    "name": "Qatar",
+    "displayName": "Qatar",
+    "aliases": [],
+    "governmentUrl": "https://www.data.gov.qa/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Limestone",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Aggregates",
+      "Rare Minerals",
+      "Clay"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 51.143509,
+    "labelLat": 25.237383,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Qatar",
+    "fullMapName": "Qatar"
+  },
+  {
+    "id": "ROU",
+    "iso3": "ROU",
+    "name": "Romania",
+    "displayName": "Romania",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ro/",
+    "currentlyMined": [
+      "Coal",
+      "Iron Ore",
+      "Copper",
+      "Lead",
+      "Zinc",
+      "Gold",
+      "Silver",
+      "Salt",
+      "Bauxite",
+      "Chromite"
+    ],
+    "foundMinerals": [
+      "Manganese",
+      "Molybdenum",
+      "Rare Earths",
+      "Uranium",
+      "Limestone"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Metals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 24.972624,
+    "labelLat": 45.733237,
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "mapName": "Romania",
+    "fullMapName": "Romania"
+  },
+  {
+    "id": "RUS",
+    "iso3": "RUS",
+    "name": "Russia",
+    "displayName": "Russia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ru/",
+    "currentlyMined": [
+      "Coal",
+      "Oil (Petroleum)",
+      "Natural Gas",
+      "Iron Ore",
+      "Copper",
+      "Aluminum",
+      "Nickel",
+      "Zinc",
+      "Gold",
+      "Silver",
+      "Diamonds",
+      "Platinum",
+      "Rare Earths",
+      "Tin",
+      "Tungsten"
+    ],
+    "foundMinerals": [
+      "Uranium",
+      "Molybdenum",
+      "Cobalt",
+      "Manganese",
+      "Phosphates",
+      "Graphite"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 44.686469,
+    "labelLat": 58.249357,
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "mapName": "Russia",
+    "fullMapName": "Russia"
+  },
+  {
+    "id": "RWA",
+    "iso3": "RWA",
+    "name": "Rwanda",
+    "displayName": "Rwanda",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.rw/",
+    "currentlyMined": [
+      "Tin",
+      "Tantalum",
+      "Tungsten (Conflict Minerals)",
+      "Gold",
+      "Methane Gas"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Copper",
+      "Cobalt",
+      "Iron Ore",
+      "Niobium"
+    ],
+    "potentialMinerals": [
+      "Minerals (Limited)"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 30.103894,
+    "labelLat": -1.897196,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Rwanda",
+    "fullMapName": "Rwanda"
+  },
+  {
+    "id": "KNA",
+    "iso3": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "displayName": "Saint Kitts and Nevis",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.kn/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Salt",
+      "Sugar (Agricultural)",
+      "Minerals"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": -62.69892299999999,
+    "labelLat": 17.258184999999997,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Saint Kitts and Nevis"
+  },
+  {
+    "id": "LCA",
+    "iso3": "LCA",
+    "name": "Saint Lucia",
+    "displayName": "Saint Lucia",
+    "aliases": [],
+    "governmentUrl": "https://data.govt.lc/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Hydropower",
+      "Geothermal",
+      "Sulfur Springs"
+    ],
+    "potentialMinerals": [
+      "Geothermal Energy"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": -60.980743000000004,
+    "labelLat": 13.913275500000001,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Saint Lucia"
+  },
+  {
+    "id": "VCT",
+    "iso3": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "displayName": "Saint Vincent and the Grenadines",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.vc/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Hydropower",
+      "Volcanic Minerals"
+    ],
+    "potentialMinerals": [
+      "Geothermal Energy"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": -61.2918795,
+    "labelLat": 12.982956999999999,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Saint Vincent and the Grenadines"
+  },
+  {
+    "id": "WSM",
+    "iso3": "WSM",
+    "name": "Samoa",
+    "displayName": "Samoa",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ws/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Volcanic Minerals",
+      "Fish"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": -172.1101375,
+    "labelLat": -13.7578265,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Samoa"
+  },
+  {
+    "id": "SMR",
+    "iso3": "SMR",
+    "name": "San Marino",
+    "displayName": "San Marino",
+    "aliases": [],
+    "governmentUrl": "https://data.sm/",
+    "currentlyMined": [
+      "Minerals (Very Limited)"
+    ],
+    "foundMinerals": [],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 12.4390105,
+    "labelLat": 43.9373115,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "San Marino"
+  },
+  {
+    "id": "STP",
+    "iso3": "STP",
+    "name": "Sao Tome and Principe",
+    "displayName": "Sao Tome and Principe",
+    "aliases": [
+      "São Tomé and Principe"
+    ],
+    "governmentUrl": "https://data.st/",
+    "currentlyMined": [
+      "Petroleum (Limited)",
+      "Aggregates"
+    ],
+    "foundMinerals": [
+      "Mineral Resources (Limited)",
+      "Fish"
+    ],
+    "potentialMinerals": [
+      "Oil (Potential)"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 6.9622095,
+    "labelLat": 0.8619445,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "São Tomé and Principe"
+  },
+  {
+    "id": "SAU",
+    "iso3": "SAU",
+    "name": "Saudi Arabia",
+    "displayName": "Saudi Arabia",
+    "aliases": [],
+    "governmentUrl": "https://www.data.gov.sa/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Gold",
+      "Copper",
+      "Phosphates",
+      "Molybdenum",
+      "Zinc",
+      "Iron Ore",
+      "Bauxite"
+    ],
+    "foundMinerals": [
+      "Silver",
+      "Rare Earths",
+      "Limestone",
+      "Gypsum",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 44.6996,
+    "labelLat": 23.806908,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Saudi Arabia",
+    "fullMapName": "Saudi Arabia"
+  },
+  {
+    "id": "SEN",
+    "iso3": "SEN",
+    "name": "Senegal",
+    "displayName": "Senegal",
+    "aliases": [],
+    "governmentUrl": "https://data.senegal.sn/",
+    "currentlyMined": [
+      "Gold",
+      "Phosphates",
+      "Iron Ore",
+      "Titanium",
+      "Limestone",
+      "Copper",
+      "Manganese",
+      "Diamonds"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Bauxite",
+      "Zinc",
+      "Salt",
+      "Petroleum",
+      "Zirconium"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Phosphates"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -14.778586,
+    "labelLat": 15.138125,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Senegal",
+    "fullMapName": "Senegal"
+  },
+  {
+    "id": "SRB",
+    "iso3": "SRB",
+    "name": "Serbia",
+    "displayName": "Serbia",
+    "aliases": [
+      "Republic of Serbia"
+    ],
+    "governmentUrl": "https://stat.gov.rs/",
+    "currentlyMined": [
+      "Coal",
+      "Copper",
+      "Gold",
+      "Lead",
+      "Zinc",
+      "Iron Ore",
+      "Bauxite",
+      "Antimony"
+    ],
+    "foundMinerals": [
+      "Molybdenum",
+      "Silver",
+      "Manganese",
+      "Chromite",
+      "Rare Earths"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Metals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 20.787989,
+    "labelLat": 44.189919,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "Serbia",
+    "fullMapName": "Republic of Serbia"
+  },
+  {
+    "id": "SYC",
+    "iso3": "SYC",
+    "name": "Seychelles",
+    "displayName": "Seychelles",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.sc/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Fish",
+      "Guano (Historical)"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 51.2474065,
+    "labelLat": -6.773329499999999,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Seychelles"
+  },
+  {
+    "id": "SLE",
+    "iso3": "SLE",
+    "name": "Sierra Leone",
+    "displayName": "Sierra Leone",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.sl/",
+    "currentlyMined": [
+      "Diamonds",
+      "Gold",
+      "Iron Ore",
+      "Bauxite",
+      "Rutile (Titanium)"
+    ],
+    "foundMinerals": [
+      "Chromite",
+      "Copper",
+      "Zinc",
+      "Rare Earths",
+      "Coal"
+    ],
+    "potentialMinerals": [
+      "Diamonds",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -11.763677,
+    "labelLat": 8.617449,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Sierra Leone",
+    "fullMapName": "Sierra Leone"
+  },
+  {
+    "id": "SGP",
+    "iso3": "SGP",
+    "name": "Singapore",
+    "displayName": "Singapore",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.sg/",
+    "currentlyMined": [
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "None (City-State)"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 103.82191,
+    "labelLat": 1.356472,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Singapore"
+  },
+  {
+    "id": "SVK",
+    "iso3": "SVK",
+    "name": "Slovakia",
+    "displayName": "Slovakia",
+    "aliases": [],
+    "governmentUrl": "https://stat.gov.sk/",
+    "currentlyMined": [
+      "Coal",
+      "Iron Ore",
+      "Copper",
+      "Manganese",
+      "Chromium",
+      "Zinc",
+      "Lead"
+    ],
+    "foundMinerals": [
+      "Magnesite",
+      "Feldspar",
+      "Limestone",
+      "Salt",
+      "Rare Earths"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Metals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 19.049868,
+    "labelLat": 48.734044,
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "mapName": "Slovakia",
+    "fullMapName": "Slovakia"
+  },
+  {
+    "id": "SVN",
+    "iso3": "SVN",
+    "name": "Slovenia",
+    "displayName": "Slovenia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.si/",
+    "currentlyMined": [
+      "Coal (Lignite)",
+      "Limestone",
+      "Dolomite",
+      "Clay",
+      "Aggregates"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Lead",
+      "Zinc",
+      "Salt"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Minerals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 14.915312,
+    "labelLat": 46.06076,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "Slovenia",
+    "fullMapName": "Slovenia"
+  },
+  {
+    "id": "SLB",
+    "iso3": "SLB",
+    "name": "Solomon Islands",
+    "displayName": "Solomon Islands",
+    "aliases": [
+      "Solomon Is."
+    ],
+    "governmentUrl": "https://data.gov.sb/",
+    "currentlyMined": [
+      "Gold",
+      "Bauxite (Limited)",
+      "Phosphates (Historical)"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Zinc",
+      "Rare Earths",
+      "Oil (Potential)"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 159.170468,
+    "labelLat": -8.029548,
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "mapName": "Solomon Is.",
+    "fullMapName": "Solomon Islands"
+  },
+  {
+    "id": "SOM",
+    "iso3": "SOM",
+    "name": "Somalia",
+    "displayName": "Somalia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.so/",
+    "currentlyMined": [
+      "Tin",
+      "Gypsum",
+      "Limestone",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Gold",
+      "Silver",
+      "Copper",
+      "Iron Ore",
+      "Uranium",
+      "Rare Earths"
+    ],
+    "potentialMinerals": [
+      "Minerals (Limited)"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 45.19238,
+    "labelLat": 3.568925,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Somalia",
+    "fullMapName": "Somalia"
+  },
+  {
+    "id": "ZAF",
+    "iso3": "ZAF",
+    "name": "South Africa",
+    "displayName": "South Africa",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.za/",
+    "currentlyMined": [
+      "Gold",
+      "Platinum Group Metals",
+      "Diamonds",
+      "Coal",
+      "Iron Ore",
+      "Manganese",
+      "Chromium",
+      "Copper",
+      "Nickel",
+      "Zinc",
+      "Lead",
+      "Silver",
+      "Phosphates"
+    ],
+    "foundMinerals": [
+      "Uranium",
+      "Rare Earths",
+      "Lithium",
+      "Molybdenum",
+      "Cobalt",
+      "Vanadium"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Platinum",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 23.665734,
+    "labelLat": -29.708776,
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "mapName": "South Africa",
+    "fullMapName": "South Africa"
+  },
+  {
+    "id": "KOR",
+    "iso3": "KOR",
+    "name": "South Korea",
+    "displayName": "South Korea",
+    "aliases": [],
+    "governmentUrl": "https://data.go.kr/",
+    "currentlyMined": [
+      "Coal (Historical)",
+      "Graphite",
+      "Limestone",
+      "Talc",
+      "Tungsten",
+      "Iron Ore",
+      "Gold",
+      "Silver"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Lead",
+      "Zinc",
+      "Molybdenum",
+      "Rare Earths",
+      "Natural Gas (Limited)"
+    ],
+    "potentialMinerals": [
+      "Rare Earths",
+      "Lithium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 128.129504,
+    "labelLat": 36.384924,
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "mapName": "South Korea",
+    "fullMapName": "South Korea"
+  },
+  {
+    "id": "SSD",
+    "iso3": "SSD",
+    "name": "South Sudan",
+    "displayName": "South Sudan",
+    "aliases": [
+      "S. Sudan",
+      "South Sudan"
+    ],
+    "governmentUrl": "https://data.gov.ss/",
+    "currentlyMined": [
+      "Petroleum",
+      "Gold",
+      "Diamonds"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Salt",
+      "Rare Earths",
+      "Uranium",
+      "Chromite"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 30.390151,
+    "labelLat": 7.230477,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "S. Sudan",
+    "fullMapName": "South Sudan"
+  },
+  {
+    "id": "ESP",
+    "iso3": "ESP",
+    "name": "Spain",
+    "displayName": "Spain",
+    "aliases": [],
+    "governmentUrl": "https://datos.gob.es/",
+    "currentlyMined": [
+      "Coal (Historical)",
+      "Mercury",
+      "Lead",
+      "Zinc",
+      "Copper",
+      "Gold",
+      "Silver",
+      "Limestone",
+      "Gypsum"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Manganese",
+      "Potash",
+      "Feldspar",
+      "Rare Earths",
+      "Uranium"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Metals"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -3.464718,
+    "labelLat": 40.090953,
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "mapName": "Spain",
+    "fullMapName": "Spain"
+  },
+  {
+    "id": "LKA",
+    "iso3": "LKA",
+    "name": "Sri Lanka",
+    "displayName": "Sri Lanka",
+    "aliases": [],
+    "governmentUrl": "https://www.data.gov.lk/",
+    "currentlyMined": [
+      "Graphite",
+      "Gemstones (Rubies, Sapphires)",
+      "Mineral Sands",
+      "Clay",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Phosphates",
+      "Iron Ore",
+      "Rare Earths",
+      "Copper",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Graphite",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 80.704823,
+    "labelLat": 7.581097,
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "mapName": "Sri Lanka",
+    "fullMapName": "Sri Lanka"
+  },
+  {
+    "id": "SDN",
+    "iso3": "SDN",
+    "name": "Sudan",
+    "displayName": "Sudan",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.sd/",
+    "currentlyMined": [
+      "Gold",
+      "Petroleum",
+      "Natural Gas",
+      "Chromium Ore",
+      "Copper (Small)",
+      "Silver",
+      "Tungsten",
+      "Zinc",
+      "Manganese",
+      "Mica"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Rare Earths",
+      "Phosphates",
+      "Uranium",
+      "Gypsum"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Oil"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 29.260657,
+    "labelLat": 16.330746,
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "mapName": "Sudan",
+    "fullMapName": "Sudan"
+  },
+  {
+    "id": "SUR",
+    "iso3": "SUR",
+    "name": "Suriname",
+    "displayName": "Suriname",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.sr/",
+    "currentlyMined": [
+      "Gold",
+      "Bauxite",
+      "Copper",
+      "Iron Ore",
+      "Diamonds"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Petroleum",
+      "Zinc",
+      "Manganese",
+      "Coal"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Bauxite"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -55.91094,
+    "labelLat": 4.143987,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Suriname",
+    "fullMapName": "Suriname"
+  },
+  {
+    "id": "SWE",
+    "iso3": "SWE",
+    "name": "Sweden",
+    "displayName": "Sweden",
+    "aliases": [],
+    "governmentUrl": "https://www.dataportal.se/",
+    "currentlyMined": [
+      "Iron Ore",
+      "Copper",
+      "Lead",
+      "Zinc",
+      "Gold",
+      "Silver",
+      "Tungsten",
+      "Phosphates"
+    ],
+    "foundMinerals": [
+      "Molybdenum",
+      "Rare Earths",
+      "Uranium",
+      "Molybdenum",
+      "Diamonds"
+    ],
+    "potentialMinerals": [
+      "Iron Ore",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 19.01705,
+    "labelLat": 65.85918,
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "mapName": "Sweden",
+    "fullMapName": "Sweden"
+  },
+  {
+    "id": "CHE",
+    "iso3": "CHE",
+    "name": "Switzerland",
+    "displayName": "Switzerland",
+    "aliases": [],
+    "governmentUrl": "https://opendata.swiss/",
+    "currentlyMined": [
+      "Salt",
+      "Limestone",
+      "Gypsum",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Clay",
+      "Sandstone",
+      "Marble",
+      "Hydropower"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 7.463965,
+    "labelLat": 46.719114,
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "mapName": "Switzerland",
+    "fullMapName": "Switzerland"
+  },
+  {
+    "id": "SYR",
+    "iso3": "SYR",
+    "name": "Syria",
+    "displayName": "Syria",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.sy/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Phosphates",
+      "Asphalt",
+      "Gypsum",
+      "Salt",
+      "Chrome",
+      "Manganese Ore"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Limestone",
+      "Marble",
+      "Rare Earths",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 38.277783,
+    "labelLat": 35.006636,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Syria",
+    "fullMapName": "Syria"
+  },
+  {
+    "id": "TJK",
+    "iso3": "TJK",
+    "name": "Tajikistan",
+    "displayName": "Tajikistan",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.tj/",
+    "currentlyMined": [
+      "Aluminum (Smelted)",
+      "Gold",
+      "Silver",
+      "Uranium",
+      "Zinc",
+      "Lead",
+      "Molybdenum"
+    ],
+    "foundMinerals": [
+      "Coal",
+      "Copper",
+      "Rare Earths",
+      "Lithium",
+      "Iron Ore",
+      "Bauxite"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Uranium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 72.587276,
+    "labelLat": 38.199835,
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "mapName": "Tajikistan",
+    "fullMapName": "Tajikistan"
+  },
+  {
+    "id": "TZA",
+    "iso3": "TZA",
+    "name": "Tanzania",
+    "displayName": "Tanzania",
+    "aliases": [
+      "United Republic of Tanzania"
+    ],
+    "governmentUrl": "https://opendata.go.tz/",
+    "currentlyMined": [
+      "Gold",
+      "Tanzanite (Zoisite)",
+      "Iron Ore",
+      "Coal",
+      "Diamonds",
+      "Tanzanite",
+      "Tanzanite",
+      "Salt",
+      "Soda Ash",
+      "Copper"
+    ],
+    "foundMinerals": [
+      "Tin",
+      "Rare Earths",
+      "Uranium",
+      "Platinum",
+      "Chromite",
+      "Graphite"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 34.959183,
+    "labelLat": -6.051866,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Tanzania",
+    "fullMapName": "United Republic of Tanzania"
+  },
+  {
+    "id": "THA",
+    "iso3": "THA",
+    "name": "Thailand",
+    "displayName": "Thailand",
+    "aliases": [],
+    "governmentUrl": "https://data.go.th/",
+    "currentlyMined": [
+      "Tin",
+      "Tungsten",
+      "Manganese",
+      "Lead",
+      "Zinc",
+      "Gypsum",
+      "Fluorite",
+      "Iron Ore",
+      "Copper"
+    ],
+    "foundMinerals": [
+      "Coal",
+      "Natural Gas",
+      "Petroleum",
+      "Rare Earths",
+      "Molybdenum",
+      "Gold"
+    ],
+    "potentialMinerals": [
+      "Tin",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 101.073198,
+    "labelLat": 15.45974,
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "mapName": "Thailand",
+    "fullMapName": "Thailand"
+  },
+  {
+    "id": "TLS",
+    "iso3": "TLS",
+    "name": "Timor-Leste",
+    "displayName": "Timor-Leste",
+    "aliases": [
+      "East Timor"
+    ],
+    "governmentUrl": "https://data.gov.tl/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Gold (Limited)",
+      "Marble",
+      "Sandalwood"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Iron Ore",
+      "Rare Earths",
+      "Chromite",
+      "Bauxite"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 125.854679,
+    "labelLat": -8.803705,
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "mapName": "Timor-Leste",
+    "fullMapName": "East Timor"
+  },
+  {
+    "id": "TGO",
+    "iso3": "TGO",
+    "name": "Togo",
+    "displayName": "Togo",
+    "aliases": [],
+    "governmentUrl": "https://data.tg/",
+    "currentlyMined": [
+      "Phosphates",
+      "Iron Ore",
+      "Limestone",
+      "Diamonds (Small)"
+    ],
+    "foundMinerals": [
+      "Gold",
+      "Rare Earths",
+      "Bauxite",
+      "Copper",
+      "Manganese"
+    ],
+    "potentialMinerals": [
+      "Phosphates",
+      "Iron Ore"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 1.058113,
+    "labelLat": 8.80722,
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "mapName": "Togo",
+    "fullMapName": "Togo"
+  },
+  {
+    "id": "TON",
+    "iso3": "TON",
+    "name": "Tonga",
+    "displayName": "Tonga",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.to/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Fish",
+      "Volcanic Minerals"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": -175.066782,
+    "labelLat": -18.9491515,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Tonga"
+  },
+  {
+    "id": "TTO",
+    "iso3": "TTO",
+    "name": "Trinidad and Tobago",
+    "displayName": "Trinidad and Tobago",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.tt/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Asphalt"
+    ],
+    "foundMinerals": [
+      "Oil",
+      "Salt",
+      "Sulfur",
+      "Minerals"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -60.9184,
+    "labelLat": 10.9989,
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "mapName": "Trinidad and Tobago",
+    "fullMapName": "Trinidad and Tobago"
+  },
+  {
+    "id": "TUN",
+    "iso3": "TUN",
+    "name": "Tunisia",
+    "displayName": "Tunisia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.tn/",
+    "currentlyMined": [
+      "Phosphates",
+      "Petroleum",
+      "Natural Gas",
+      "Salt",
+      "Iron Ore",
+      "Lead",
+      "Zinc"
+    ],
+    "foundMinerals": [
+      "Zinc",
+      "Copper",
+      "Rare Earths",
+      "Gypsum",
+      "Bauxite"
+    ],
+    "potentialMinerals": [
+      "Phosphates",
+      "Oil"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 9.007881,
+    "labelLat": 33.687263,
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "mapName": "Tunisia",
+    "fullMapName": "Tunisia"
+  },
+  {
+    "id": "TUR",
+    "iso3": "TUR",
+    "name": "Turkey",
+    "displayName": "Turkey",
+    "aliases": [],
+    "governmentUrl": "https://turkiye.gov.tr/",
+    "currentlyMined": [
+      "Coal",
+      "Copper",
+      "Boron",
+      "Chromite",
+      "Gold",
+      "Silver",
+      "Lead",
+      "Zinc",
+      "Iron Ore",
+      "Manganese",
+      "Limestone",
+      "Phosphates"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Molybdenum",
+      "Antimony",
+      "Fluorite",
+      "Titanium"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 34.508268,
+    "labelLat": 39.345388,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Turkey",
+    "fullMapName": "Turkey"
+  },
+  {
+    "id": "TKM",
+    "iso3": "TKM",
+    "name": "Turkmenistan",
+    "displayName": "Turkmenistan",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.tm/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Sulfur",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Phosphates",
+      "Iodine",
+      "Bromine",
+      "Rare Earths",
+      "Oil"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 58.676647,
+    "labelLat": 39.855246,
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "mapName": "Turkmenistan",
+    "fullMapName": "Turkmenistan"
+  },
+  {
+    "id": "TUV",
+    "iso3": "TUV",
+    "name": "Tuvalu",
+    "displayName": "Tuvalu",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.tv/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Very Limited)"
+    ],
+    "foundMinerals": [
+      "Phosphates (Historical)",
+      "Fish"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": false,
+    "labelLng": 178.01600200000001,
+    "labelLat": -7.549085999999999,
+    "continent": null,
+    "subregion": null,
+    "mapName": null,
+    "fullMapName": "Tuvalu"
+  },
+  {
+    "id": "UGA",
+    "iso3": "UGA",
+    "name": "Uganda",
+    "displayName": "Uganda",
+    "aliases": [],
+    "governmentUrl": "https://data.go.ug/",
+    "currentlyMined": [
+      "Gold",
+      "Copper",
+      "Cobalt",
+      "Coltan",
+      "Iron Ore",
+      "Salt",
+      "Limestone",
+      "Phosphates",
+      "Natural Gas"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Uranium",
+      "Diamonds",
+      "Tin",
+      "Tungsten"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Copper"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 32.948555,
+    "labelLat": 1.972589,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Uganda",
+    "fullMapName": "Uganda"
+  },
+  {
+    "id": "UKR",
+    "iso3": "UKR",
+    "name": "Ukraine",
+    "displayName": "Ukraine",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ua/",
+    "currentlyMined": [
+      "Coal",
+      "Iron Ore",
+      "Manganese Ore",
+      "Titanium",
+      "Uranium",
+      "Copper",
+      "Zinc",
+      "Lead",
+      "Gold",
+      "Natural Gas",
+      "Petroleum"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Molybdenum",
+      "Chromium",
+      "Nickel",
+      "Aluminum",
+      "Graphite"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Uranium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 32.140865,
+    "labelLat": 49.724739,
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "mapName": "Ukraine",
+    "fullMapName": "Ukraine"
+  },
+  {
+    "id": "ARE",
+    "iso3": "ARE",
+    "name": "United Arab Emirates",
+    "displayName": "United Arab Emirates",
+    "aliases": [],
+    "governmentUrl": "https://bayanat.ae/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Aggregates",
+      "Salt",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Phosphates",
+      "Copper",
+      "Gold",
+      "Chromite"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 54.547256,
+    "labelLat": 23.466285,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "United Arab Emirates",
+    "fullMapName": "United Arab Emirates"
+  },
+  {
+    "id": "GBR",
+    "iso3": "GBR",
+    "name": "United Kingdom",
+    "displayName": "United Kingdom",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.uk/",
+    "currentlyMined": [
+      "Coal (Historical)",
+      "Oil",
+      "Natural Gas",
+      "Aggregates",
+      "Chalk",
+      "Limestone",
+      "Kaolin",
+      "Salt",
+      "Gypsum"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Lead",
+      "Zinc",
+      "Copper",
+      "Tin",
+      "Rare Earths (Potential)"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -2.116346,
+    "labelLat": 54.402739,
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "mapName": "United Kingdom",
+    "fullMapName": "United Kingdom"
+  },
+  {
+    "id": "USA",
+    "iso3": "USA",
+    "name": "United States of America",
+    "displayName": "United States of America",
+    "aliases": [],
+    "governmentUrl": "https://data.gov/",
+    "currentlyMined": [
+      "Coal",
+      "Copper",
+      "Gold",
+      "Iron Ore",
+      "Molybdenum",
+      "Lead",
+      "Zinc",
+      "Phosphates",
+      "Potash",
+      "Silver",
+      "Uranium",
+      "Rare Earths",
+      "Petroleum",
+      "Natural Gas"
+    ],
+    "foundMinerals": [
+      "Cobalt",
+      "Lithium",
+      "Tungsten",
+      "Chromium",
+      "Vanadium",
+      "Antimony"
+    ],
+    "potentialMinerals": [
+      "Rare Earth Elements",
+      "Lithium",
+      "Cobalt"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -97.482602,
+    "labelLat": 39.538479,
+    "continent": "North America",
+    "subregion": "Northern America",
+    "mapName": "United States of America",
+    "fullMapName": "United States of America"
+  },
+  {
+    "id": "URY",
+    "iso3": "URY",
+    "name": "Uruguay",
+    "displayName": "Uruguay",
+    "aliases": [],
+    "governmentUrl": "https://catalogodatos.gub.uy/",
+    "currentlyMined": [
+      "Aggregates",
+      "Clay",
+      "Limestone",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Gold",
+      "Rare Earths",
+      "Arable Land"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -55.966942,
+    "labelLat": -32.961127,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Uruguay",
+    "fullMapName": "Uruguay"
+  },
+  {
+    "id": "UZB",
+    "iso3": "UZB",
+    "name": "Uzbekistan",
+    "displayName": "Uzbekistan",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.uz/",
+    "currentlyMined": [
+      "Gold",
+      "Copper",
+      "Molybdenum",
+      "Zinc",
+      "Lead",
+      "Natural Gas",
+      "Petroleum",
+      "Uranium",
+      "Silver"
+    ],
+    "foundMinerals": [
+      "Coal",
+      "Rare Earths",
+      "Tungsten",
+      "Chromium",
+      "Iron Ore",
+      "Lithium"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Uranium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 64.005429,
+    "labelLat": 41.693603,
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "mapName": "Uzbekistan",
+    "fullMapName": "Uzbekistan"
+  },
+  {
+    "id": "VUT",
+    "iso3": "VUT",
+    "name": "Vanuatu",
+    "displayName": "Vanuatu",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.vu/",
+    "currentlyMined": [
+      "Aggregates",
+      "Minerals (Limited)"
+    ],
+    "foundMinerals": [
+      "Volcanic Minerals",
+      "Fish"
+    ],
+    "potentialMinerals": [
+      "Minor Resources"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 166.908762,
+    "labelLat": -15.37153,
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "mapName": "Vanuatu",
+    "fullMapName": "Vanuatu"
+  },
+  {
+    "id": "VEN",
+    "iso3": "VEN",
+    "name": "Venezuela",
+    "displayName": "Venezuela",
+    "aliases": [],
+    "governmentUrl": "https://www.datos.gob.ve/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Gold",
+      "Diamonds",
+      "Coal",
+      "Iron Ore",
+      "Bauxite",
+      "Titanium",
+      "Phosphates"
+    ],
+    "foundMinerals": [
+      "Copper",
+      "Rare Earths",
+      "Lithium",
+      "Uranium",
+      "Cobalt"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gold"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": -64.599381,
+    "labelLat": 7.182476,
+    "continent": "South America",
+    "subregion": "South America",
+    "mapName": "Venezuela",
+    "fullMapName": "Venezuela"
+  },
+  {
+    "id": "VNM",
+    "iso3": "VNM",
+    "name": "Vietnam",
+    "displayName": "Vietnam",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.vn/",
+    "currentlyMined": [
+      "Coal",
+      "Tin",
+      "Tungsten",
+      "Iron Ore",
+      "Gold",
+      "Chromite",
+      "Copper",
+      "Zinc",
+      "Lead",
+      "Phosphates"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Bauxite",
+      "Manganese",
+      "Molybdenum",
+      "Natural Gas",
+      "Petroleum"
+    ],
+    "potentialMinerals": [
+      "Coal",
+      "Rare Earths"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 105.387292,
+    "labelLat": 21.715416,
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "mapName": "Vietnam",
+    "fullMapName": "Vietnam"
+  },
+  {
+    "id": "YEM",
+    "iso3": "YEM",
+    "name": "Yemen",
+    "displayName": "Yemen",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.ye/",
+    "currentlyMined": [
+      "Petroleum",
+      "Natural Gas",
+      "Coal",
+      "Gold (Limited)",
+      "Phosphates",
+      "Salt"
+    ],
+    "foundMinerals": [
+      "Iron Ore",
+      "Copper",
+      "Rare Earths",
+      "Chromite",
+      "Manganese"
+    ],
+    "potentialMinerals": [
+      "Oil",
+      "Gas"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 45.874383,
+    "labelLat": 15.328226,
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "mapName": "Yemen",
+    "fullMapName": "Yemen"
+  },
+  {
+    "id": "ZMB",
+    "iso3": "ZMB",
+    "name": "Zambia",
+    "displayName": "Zambia",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.zm/",
+    "currentlyMined": [
+      "Copper",
+      "Cobalt",
+      "Gold",
+      "Zinc",
+      "Lead",
+      "Coal",
+      "Emeralds",
+      "Limestone"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Iron Ore",
+      "Manganese",
+      "Nickel",
+      "Petroleum"
+    ],
+    "potentialMinerals": [
+      "Copper",
+      "Cobalt"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 26.395298,
+    "labelLat": -14.660804,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Zambia",
+    "fullMapName": "Zambia"
+  },
+  {
+    "id": "ZWE",
+    "iso3": "ZWE",
+    "name": "Zimbabwe",
+    "displayName": "Zimbabwe",
+    "aliases": [],
+    "governmentUrl": "https://data.gov.zw/",
+    "currentlyMined": [
+      "Gold",
+      "Platinum Group Metals",
+      "Diamonds",
+      "Nickel",
+      "Copper",
+      "Coal",
+      "Iron Ore",
+      "Lithium"
+    ],
+    "foundMinerals": [
+      "Rare Earths",
+      "Vanadium",
+      "Tungsten",
+      "Chromium",
+      "Manganese",
+      "Silver"
+    ],
+    "potentialMinerals": [
+      "Gold",
+      "Platinum",
+      "Lithium"
+    ],
+    "hasData": true,
+    "hasMapFeature": true,
+    "labelLng": 29.925444,
+    "labelLat": -18.91164,
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "mapName": "Zimbabwe",
+    "fullMapName": "Zimbabwe"
+  }
+]

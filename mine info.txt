@@ -1,0 +1,199 @@
+So I've added the information of every country. When I click one country, the map and the world will go to the left top corner, and all the information that I want to show will be shown in the right side and in the bottom.
+
+
+Country	Government Website	Currently Mined Minerals	Found Minerals	Potential Future Minerals
+Afghanistan	http://president.gov.af/en	Coal, Natural Gas, Copper, Marble	Lithium, Rare Earth Elements, Iron Ore, Chromite, Precious Stones, Gold	Rare Earth Elements, Lithium
+Albania	http://www.e-albania.al	Chromium, Nickel, Copper	Bauxite, Mineral Resources, Coal	Copper, Nickel
+Algeria	http://www.el-mouradia.dz	Petroleum, Natural Gas, Phosphates	Iron Ore, Lead, Zinc, Uranium	Rare Earth Elements
+Andorra	https://www.govern.ad	Iron Ore (Limited), Lead, Mineral Water	Lead, Iron Ore, Timber	Minor Minerals
+Angola	http://www.governo.gov.ao	Petroleum, Diamonds, Iron Ore, Copper, Manganese	Phosphates, Uranium, Feldspar	Iron Ore, Copper, Manganese
+Antigua and Barbuda	https://ab.gov.ag	Aggregates (Sand, Gravel)	Limestone, Clay	Minor Construction Materials
+Argentina	http://www.argentina.gob.ar	Coal, Copper, Gold, Lithium, Silver, Zinc	Petroleum, Natural Gas, Borates, Potash	Lithium, Rare Earth Elements
+Armenia	https://www.e-gov.am	Copper, Molybdenum, Gold, Zinc	Iron Ore, Manganese, Rare Metals	Copper, Molybdenum
+Australia	https://www.australia.gov.au	Iron Ore, Coal, Gold, Lithium, Copper, Nickel, Bauxite, Zinc, Silver, Rare Earths	Uranium, Lead, Tin, Manganese, Diamonds	Rare Earth Elements, Lithium
+Austria	https://www.austria.gv.at	Magnesite, Salt, Limestone, Clay	Iron Ore, Copper, Graphite	Minor Industrial Minerals
+Azerbaijan	https://www.opendata.az	Petroleum, Natural Gas, Iron Ore, Copper, Zinc, Aluminum	Molybdenum, Gold, Silver, Chromite	Natural Gas, Oil
+Bahamas	https://www.bahamas.gov.bs	Aggregates (Sand, Gravel, Crushed Stone)	Limestone	Minor Construction Materials
+Bahrain	https://www.data.gov.bh	Petroleum, Natural Gas, Pearls	Salt, Minerals	Oil, Gas
+Bangladesh	http://data.gov.bd	Natural Gas, Coal, Ceramic Clay	Titanium Ore, Feldspar, Limestone, Silica Sand	Coal, Natural Gas
+Barbados	https://www.barbados.gov.bb	Petroleum (Limited), Natural Gas	Limestone	Minor Resources
+Belarus	https://opendata.by	Petroleum, Natural Gas, Potash, Salt	Peat, Coal, Iron Ore, Copper	Potash, Oil
+Belgium	http://data.gov.be	Construction Materials, Silica Sand	Carbonates, Coal (Historical), Limestone	Minor Industrial Minerals
+Belize	https://www.belize.gov.bz	Petroleum, Aggregates	Natural Gas, Limestone, Dolomite	Oil, Gas
+Benin	https://data.gouv.bj	Iron Ore, Gold, Marble, Limestone	Phosphates, Bauxite, Chromite	Iron Ore, Gold
+Bhutan	https://data.bhutan.gov.bt	Gypsum, Dolomite, Limestone, Granite	Coal, Clay, Feldspar	Minor Industrial Minerals
+Bolivia	http://datos.gob.bo	Tin, Silver, Gold, Lithium, Zinc, Lead, Copper	Wolfram, Antimony, Bauxite	Lithium, Rare Earths
+Bosnia and Herzegovina	https://cbbh.ba	Coal, Iron Ore, Zinc, Lead, Bauxite	Copper, Salt, Limestone, Manganese	Coal, Metals
+Botswana	https://www.botswana.gov.bw	Diamonds, Copper, Coal, Nickel, Iron Ore, Soda Ash	Potash, Salt, Silver, Gold	Copper, Iron Ore
+Brazil	https://www.gov.br	Iron Ore, Bauxite, Manganese, Nickel, Niobium, Gold, Silver, Copper, Tin	Phosphates, Petroleum, Natural Gas, Rare Earths	Iron Ore, Rare Earths
+Brunei	https://www.data.gov.bn	Petroleum, Natural Gas	Aggregates, Minerals	Oil, Gas
+Bulgaria	https://data.egov.bg	Coal, Copper, Lead, Zinc, Bauxite, Timber	Iron Ore, Manganese, Chromite	Coal, Metals
+Burkina Faso	https://www.data.gov.bf	Gold, Zinc, Manganese, Iron Ore, Lead	Silver, Copper, Granite, Limestone	Gold, Iron Ore
+Burundi	https://data.bi.gov.bi	Cobalt, Copper, Tin, Tantalum, Gold, Tungsten (Conflict Minerals)	Niobium, Rare Earth Oxides, Uranium, Vanadium	Cobalt, Rare Earths
+Cabo Verde	https://www.data.cv	Aggregates (Salt, Aggregates)	Basalt, Limestone	Minor Construction Materials
+Cambodia	https://data.go.kh	Bauxite, Iron Ore, Manganese, Phosphates, Gas, Oil, Gemstones	Timber, Hydropower	Iron Ore, Oil
+Cameroon	https://data.cm	Petroleum, Bauxite, Iron Ore, Diamonds, Gold	Tin, Tungsten, Uranium, Phosphates	Oil, Iron Ore
+Canada	https://open.canada.ca	Iron Ore, Copper, Nickel, Potash, Uranium, Gold, Cobalt, Zinc	Coal, Natural Gas, Oil, Rare Earths, Lithium	Rare Earth Elements, Lithium
+Central African Republic	https://rca.gov.cf	Diamonds, Gold, Uranium	Zinc, Tin, Iron Ore, Rare Earths	Gold, Uranium
+Chad	https://data.td	Petroleum, Natural Gas, Gold, Tin	Uranium, Phosphates, Salt	Oil, Gold
+Chile	https://datos.gob.cl	Copper, Molybdenum, Lithium, Gold, Silver, Iron Ore, Nitrates	Rhenium, Cobalt, Iodine, Potash	Lithium, Cobalt
+China	https://data.stats.gov.cn	Coal, Iron Ore, Copper, Aluminum, Gold, Zinc, Lead, Rare Earths, Tungsten, Molybdenum	Petroleum, Natural Gas, Uranium, Phosphates, Tin, Manganese	Rare Earths, Uranium
+Colombia	https://datos.gov.co	Coal, Petroleum, Natural Gas, Gold, Copper, Emeralds, Nickel	Iron Ore, Zinc, Diamonds, Silver	Copper, Nickel, Iron Ore
+Comoros	https://data.km	Mineral Resources (Limited)	Volcanic Minerals, Basalt	Minor Resources
+Congo (Congo-Brazzaville)	https://data.congo.cg	Petroleum, Diamonds, Gold, Zinc, Copper	Iron Ore, Phosphates, Cobalt	Oil, Iron Ore
+Costa Rica	https://data.gob.cr	Aggregates, Minerals (Limited)	Hydropower, Geothermal	Rare Minerals
+Côte d'Ivoire	https://data.gouv.ci	Gold, Diamonds, Manganese, Nickel, Bauxite, Copper	Iron Ore, Cobalt, Phosphates	Gold, Iron Ore
+Croatia	https://data.gov.hr	Petroleum, Coal, Bauxite, Clay	Gypsum, Limestone, Dolomite, Salt	Coal, Oil
+Cuba	https://data.gob.cu	Nickel, Cobalt, Copper, Chromite, Iron Ore, Gold	Uranium, Manganese, Salt	Nickel, Cobalt
+Cyprus	https://data.gov.cy	Copper, Pyrites, Gypsum, Limestone, Salt	Iron Ore, Chromite, Gold	Copper, Rare Earths
+Czechia (Czech Republic)	https://data.gov.cz	Hard Coal, Soft Coal, Kaolin, Graphite, Clay	Copper, Lead, Zinc, Uranium, Timber	Coal, Minerals
+Democratic Republic of the Congo	https://data.gov.cd	Cobalt, Copper, Diamonds, Gold, Zinc, Tin, Tantalum, Tungsten (Conflict Minerals)	Lithium, Rare Earths, Petroleum, Natural Gas, Uranium	Cobalt, Copper, Lithium
+Denmark	https://data.gov.dk	Petroleum, Natural Gas, Aggregates, Salt	Chalk, Limestone, Kaolin, Clay	Oil, Gas
+Djibouti	https://data.dj.gov	Aggregates, Salt, Geothermal	Limestone, Volcanic Minerals	Geothermal Energy
+Dominica	https://data.gov.dm	Aggregates, Minerals (Limited)	Hydropower, Geothermal	Geothermal Energy
+Dominican Republic	https://data.gob.do	Gold, Silver, Nickel, Bauxite	Copper, Iron Ore, Zinc, Petroleum	Gold, Nickel
+Ecuador	https://www.datos.gob.ec	Petroleum, Gold, Silver, Copper, Zinc	Natural Gas, Coal, Phosphates, Limestone	Oil, Gold
+Egypt	https://data.gov.eg	Petroleum, Natural Gas, Gold, Iron Ore, Phosphates, Salt	Limestone, Gypsum, Talc, Rare Earths	Oil, Gas, Rare Earths
+El Salvador	https://datos.gob.sv	Aggregates, Gold (Limited), Geothermal	Limestone, Dolomite, Clay	Geothermal Energy
+Equatorial Guinea	https://data.ge	Petroleum, Natural Gas, Gold, Timber	Titanium Ore, Bauxite, Manganese	Oil, Gas
+Eritrea	https://data.eritrea.gov.er	Gold, Silver, Copper, Zinc, Potash, Salt	Limestone, Feldspar, Uranium	Gold, Minerals
+Estonia	https://data.gov.ee	Oil Shale, Petroleum, Phosphorite, Peat, Clay	Limestone, Dolomite, Salt	Oil Shale, Phosphorite
+Eswatini (fmr. Swaziland)	https://data.gov.sz	Diamonds, Coal, Asbestos	Iron Ore, Gold, Tin, Titanium, Vermiculite	Coal, Metals
+Ethiopia	https://data.gov.et	Gold, Copper, Potash, Salt	Hydropower, Natural Gas, Iron Ore, Platinum	Gold, Potash, Copper
+Fiji	https://data.gov.fj	Aggregates, Minerals (Limited)	Gold, Copper, Precious Stones	Rare Minerals
+Finland	https://www.avoindata.fi	Chromite, Copper, Gold, Iron Ore, Nickel, Silver, Zinc, Limestone	Rare Earths, Uranium, Clay, Feldspar	Nickel, Copper
+France	https://www.data.gouv.fr	Bauxite, Coal (Historical), Potash, Salt, Uranium, Feldspar, Limestone	Iron Ore, Zinc, Lead, Gypsum, Kaolin	Rare Earths, Uranium
+Gabon	https://data.gabon.ga	Petroleum, Manganese, Iron Ore, Gold, Uranium	Diamonds, Copper, Zinc, Phosphates	Oil, Iron Ore
+Gambia	https://data.gov.gm	Aggregates, Minerals (Limited)	Ilmenite, Salt, Phosphates, Clay	Minor Resources
+Georgia	https://www.data.gov.ge	Copper, Gold, Iron Ore, Manganese, Coal	Zinc, Silver, Chromite, Rare Metals	Copper, Gold
+Germany	https://www.govdata.de	Coal (Historical), Salt, Potash, Lignite, Clay	Iron Ore, Copper, Zinc, Lead, Uranium	Coal, Minerals (Limited)
+Ghana	https://data.gov.gh	Gold, Bauxite, Diamonds, Manganese, Iron Ore	Zinc, Copper, Limestone, Salt, Petroleum	Gold, Iron Ore
+Greece	https://data.gov.gr	Bauxite, Nickel, Chromite, Iron Ore, Magnesite, Salt	Copper, Lead, Zinc, Silver, Gold	Nickel, Copper
+Grenada	https://data.gov.gd	Aggregates, Minerals (Limited)	Hydropower, Geothermal	Minor Resources
+Guatemala	https://datos.gob.gt	Antimony, Copper, Gold, Nickel, Zinc, Phosphates	Iron Ore, Molybdenum, Tin, Salt	Copper, Gold
+Guinea	https://data.gov.gn	Gold, Aluminum (Bauxite), Iron Ore, Diamonds	Graphite, Copper, Zinc, Rare Earths, Coal	Iron Ore, Bauxite
+Guinea-Bissau	https://data.gw	Aggregates, Phosphates (Limited), Fish	Bauxite, Gold, Minerals	Minor Resources
+Guyana	https://data.gov.gy	Gold, Petroleum, Diamonds, Copper, Bauxite	Iron Ore, Manganese, Zinc, Rare Earths, Uranium	Oil, Gold
+Haiti	https://data.haiti.gov.ht	Aggregates, Minerals (Limited)	Copper, Gold, Rare Earths	Minor Resources
+Holy See	https://www.vatican.va	None	None	None
+Honduras	https://datos.gob.hn	Gold, Silver, Copper, Zinc, Iron Ore, Limestone	Lead, Antimony, Molybdenum, Salt	Gold, Silver
+Hungary	https://stat.gov.hu	Bauxite, Coal, Natural Gas, Limestone, Clay	Iron Ore, Copper, Lead, Zinc, Uranium	Coal, Bauxite
+Iceland	https://vefur.island.is	Aggregates, Geothermal Energy (Heat)	Aluminum (Smelted Imported), Diatomite, Rare Earth Minerals	Geothermal Energy, Aluminum
+India	https://data.gov.in	Coal, Iron Ore, Bauxite, Chromite, Manganese, Mica, Zinc, Lead, Gold, Copper, Limestone	Rare Earths, Uranium, Thorium, Titanium, Feldspar	Rare Earth Elements, Lithium
+Indonesia	https://data.go.id	Coal, Copper, Gold, Nickel, Tin, Cobalt, Bauxite, Iron Ore, Silver, Natural Gas	Petroleum, Phosphates, Rare Earths, Uranium, Diamonds	Nickel, Cobalt, Rare Earths
+Iran	https://data.gov.ir	Petroleum, Natural Gas, Iron Ore, Copper, Chromium, Zinc, Lead, Manganese	Uranium, Molybdenum, Cobalt, Rare Earths, Gold	Oil, Gas, Rare Earths
+Iraq	https://data.gov.iq	Petroleum, Natural Gas, Sulfur, Phosphates	Limestone, Gypsum, Rare Earths, Uranium	Oil, Gas
+Ireland	https://data.gov.ie	Zinc, Lead, Copper, Silver, Barite, Dolomite, Gypsum	Limestone, Natural Gas, Peat, Graphite	Zinc, Copper
+Israel	https://info.data.gov.il	Phosphates, Potash, Magnesium, Salt, Bromine, Clay	Limestone, Copper, Gold, Rare Earths, Iron Ore	Potash, Rare Earths
+Italy	https://www.dati.gov.it	Marble, Feldspar, Limestone, Salt, Gypsum, Baryte, Pyrite	Iron Ore, Copper, Zinc, Lead, Coal, Geothermal	Marble, Minerals
+Jamaica	https://data.gov.jm	Bauxite, Gypsum, Limestone, Aggregates	Salt, Phosphates, Petroleum (Limited)	Bauxite, Minerals
+Japan	https://www.data.go.jp	Coal, Copper, Gold, Zinc, Lead, Silver, Limestone, Clay, Dolomite	Natural Gas, Chromite, Manganese, Rare Earths, Geothermal	Rare Earths, Geothermal
+Jordan	https://portal.jordan.gov.jo	Phosphates, Potash, Salt, Bromide, Dead Sea Minerals	Copper, Iron Ore, Zinc, Lead, Uranium, Manganese	Potash, Phosphates
+Kazakhstan	https://data.egov.kz	Uranium, Iron Ore, Copper, Coal, Lead, Zinc, Aluminum, Gold, Silver	Manganese, Chromium, Molybdenum, Rare Earths, Oil, Gas	Uranium, Rare Earths
+Kenya	https://data.go.ke	Gold, Soda Ash, Titanium, Salt, Gemstones, Limestone, Coal	Copper, Iron Ore, Zinc, Rare Earths, Petroleum, Natural Gas	Gold, Rare Earths
+Kiribati	https://data.gov.ki	Aggregates, Minerals (Limited)	Phosphates (Historical), Fish	Minor Resources
+Kuwait	https://e.gov.kw	Petroleum, Natural Gas, Sulfur, Salt	Limestone, Gypsum	Oil, Gas
+Kyrgyzstan	https://www.stat.gov.kg	Gold, Antimony, Mercury, Coal, Lead, Zinc, Bismuth	Uranium, Rare Earths, Tin, Tungsten, Molybdenum	Gold, Rare Earths
+Laos	https://data.gov.la	Tin, Copper, Gold, Coal, Gypsum, Potash	Iron Ore, Rare Earths, Phosphates, Bauxite, Silver	Tin, Gold
+Latvia	https://data.gov.lv	Dolomite, Limestone, Peat, Oil, Clay	Mineral Resources (Limited), Natural Gas	Dolomite, Peat
+Lebanon	https://data.gov.lb	Limestone, Marble, Aggregates	Salt, Phosphates, Iron Ore, Copper	Marble, Minerals
+Lesotho	https://data.gov.ls	Diamonds, Aggregates	Water (Hydropower), Iron Ore, Copper, Gold	Diamonds, Rare Minerals
+Liberia	https://data.gov.lr	Iron Ore, Diamonds, Gold, Timber, Aggregates	Copper, Zinc, Rare Earths, Platinum, Uranium	Iron Ore, Gold
+Libya	https://data.gov.ly	Petroleum, Natural Gas, Gypsum	Iron Ore, Phosphates, Salt, Gold	Oil, Gas
+Liechtenstein	https://data.liechtenstein.li	Minerals (Limited), Hydropower	None	Hydroelectric Energy
+Lithuania	https://data.gov.lt	Peat, Clay, Limestone, Dolomite, Sand, Gravel	Oil, Natural Gas, Amber, Salt	Peat, Oil
+Luxembourg	https://data.public.lu	Construction Materials, Minerals (Limited)	Iron Ore (Historical), Slate, Limestone	Minor Resources
+Madagascar	https://data.gov.mg	Gold, Chromite, Emeralds, Graphite, Coal, Sapphires, Rubies	Iron Ore, Copper, Nickel, Rare Earths, Bauxite	Gold, Graphite
+Malawi	https://data.gov.mw	Coal (Unexploited), Limestone, Uranium (Unexploited), Bauxite (Unexploited)	Rare Earths, Phosphates, Clay, Salt	Coal, Uranium
+Malaysia	https://www.data.gov.my	Tin, Copper, Gold, Bauxite, Iron Ore, Coal, Natural Gas, Petroleum	Rare Earths, Diamonds, Chromite, Molybdenum	Tin, Rare Earths
+Maldives	https://data.gov.mv	Minerals (Very Limited)	Fish, Aggregates	Minor Resources
+Mali	https://data.gov.ml	Gold, Phosphates, Granite, Diamonds, Iron Ore, Copper, Bauxite	Manganese, Lithium, Rare Earths, Uranium, Coal	Gold, Iron Ore
+Malta	https://data.gov.mt	Limestone, Clay, Salt, Aggregates	Globigerina Limestone, Dolomite, Rare Minerals	Minor Resources
+Marshall Islands	https://data.gov.mh	Minerals (Limited)	Phosphates (Historical), Aggregates	Minor Resources
+Mauritania	https://data.gov.mr	Gold, Iron Ore, Copper, Diamonds, Gypsum, Salt	Phosphates, Bauxite, Uranium, Rare Earths, Oil, Gas	Iron Ore, Gold
+Mauritius	https://data.gov.mu	Aggregates, Minerals (Limited)	Sugar (Agricultural), Petroleum (Limited)	Minor Resources
+Mexico	https://datos.gob.mx	Silver, Gold, Copper, Lead, Zinc, Molybdenum, Coal, Iron Ore, Petroleum, Natural Gas	Rare Earths, Uranium, Graphite, Diamonds, Tellurium	Silver, Gold, Rare Earths
+Micronesia	https://data.fm	Minerals (Limited)	Phosphates (Historical), Aggregates	Minor Resources
+Moldova	https://data.md	Lignite, Gypsum, Limestone, Phosphorites, Clay	Arable Land, Peat, Salt, Natural Gas (Limited)	Lignite, Clay
+Monaco	https://data.gov.mc	None	None	None
+Mongolia	https://data.mn	Coal, Copper, Molybdenum, Gold, Fluorspar, Iron, Nickel, Phosphates, Silver, Tin, Tungsten, Zinc	Rare Earths, Uranium, Oil, Lithium, Rare Metals	Copper, Coal, Rare Earths
+Montenegro	https://data.gov.me	Coal, Bauxite, Iron Ore, Lead, Zinc	Copper, Silver, Chromite, Manganese	Coal, Metals
+Morocco	https://data.gov.ma	Phosphates, Zinc, Lead, Copper, Molybdenum, Salt, Gypsum, Iron Ore	Silver, Gold, Fluorite, Rare Earths, Graphite, Cobalt	Phosphates, Rare Earths
+Mozambique	https://data.gov.mz	Coal, Natural Gas, Titanium, Iron Ore, Bentonite	Gold, Copper, Rare Earths, Diamonds, Aluminum, Uranium	Coal, Gas, Iron Ore
+Myanmar (formerly Burma)	https://data.gov.mm	Copper, Tin, Nickel, Gold, Iron Ore, Coal, Limestone, Jade	Tungsten, Molybdenum, Rare Earths, Rubies, Sapphires, Natural Gas	Copper, Tin
+Namibia	https://nsa.org.na	Diamonds, Uranium, Phosphates, Copper, Coal, Salt, Lithium	Rare Earths, Gold, Zinc, Rare Metals, Iron Ore	Uranium, Lithium
+Nauru	https://data.gov.nr	Aggregates, Minerals (Very Limited)	Phosphates (Historical), Guano	Minor Resources
+Nepal	http://nationaldata.gov.np	Limestone, Coal, Talc, Copper, Iron Ore, Mica	Gold, Silver, Rare Earths, Zinc, Lead, Hydropower	Copper, Coal
+Netherlands	https://data.overheid.nl	Petroleum, Natural Gas, Salt, Aggregates, Clay	Peat, Chalk, Limestone, Iron Ore (Historical)	Oil, Gas
+New Zealand	https://www.data.govt.nz	Gold, Silver, Coal, Iron Ore, Limestone, Diatomite, Pumice	Copper, Zinc, Lead, Rare Earths, Geothermal	Rare Earths, Gold
+Nicaragua	https://datos.gob.ni	Gold, Silver, Copper, Zinc, Aggregates, Limestone	Iron Ore, Molybdenum, Salt, Petroleum	Gold, Silver
+Niger	https://data.gov.ne	Uranium, Gold, Coal, Tin, Phosphates, Salt, Limestone	Iron Ore, Copper, Rare Earths, Bauxite, Oil	Uranium, Gold
+Nigeria	https://data.gov.ng	Petroleum, Natural Gas, Coal, Tin, Columbite, Limestone, Lead, Zinc	Iron Ore, Niobium, Rare Earths, Gold, Diamonds	Oil, Gas, Iron Ore
+North Korea	https://data.kp	Coal, Iron Ore, Copper, Zinc, Lead, Gold, Magnesite, Fluorspar	Molybdenum, Rare Earths, Tungsten, Uranium, Phosphates	Coal, Iron Ore
+North Macedonia	https://data.mk	Coal, Iron Ore, Copper, Zinc, Lead, Chromite, Nickel	Molybdenum, Gold, Silver, Manganese, Gypsum	Coal, Metals
+Norway	https://data.norge.no	Petroleum, Natural Gas, Coal (Historical), Iron Ore, Zinc, Lead, Copper, Gold, Silver, Titanium	Rare Earths, Molybdenum, Uranium, Feldspar, Phosphates	Oil, Gas, Rare Earths
+Oman	https://data.gov.om	Petroleum, Natural Gas, Copper, Chrome, Salt, Aggregates	Limestone, Gypsum, Marble, Rare Earths, Gold	Oil, Gas
+Pakistan	https://data.gov.pk	Coal, Chromite, Gold, Copper, Iron Ore, Gypsum, Salt, Limestone, Marble	Uranium, Rare Earths, Bauxite, Manganese, Zinc, Lead	Coal, Gold
+Palau	https://data.gov.pw	Aggregates, Minerals (Limited)	Fish, Phosphates (Historical)	Minor Resources
+Palestine State	http://opendata.ps	Aggregates (Limited), Phosphates, Limestone	Rare Minerals, Clay, Salt	Phosphates, Minerals
+Panama	https://www.datosabiertos.gob.pa	Copper, Gold, Iron Ore, Hydropower	Zinc, Silver, Molybdenum, Petroleum, Rare Earths	Copper, Gold
+Papua New Guinea	https://data.gov.pg	Gold, Copper, Silver, Nickel, Coal, Petroleum, Natural Gas, Cobalt	Rare Earths, Chromium, Tin, Diamonds, Uranium	Gold, Copper
+Paraguay	http://datos.gov.py	Limestone, Clay, Aggregates, Hydropower	Iron Ore, Titanium, Manganese, Mica, Rare Metals	Hydroelectric Energy
+Peru	https://www.datosabiertos.gob.pe	Copper, Gold, Silver, Zinc, Lead, Iron Ore, Molybdenum, Coal, Natural Gas, Petroleum	Phosphates, Potash, Rare Earths, Cobalt, Lithium	Copper, Gold, Lithium
+Philippines	https://data.gov.ph	Copper, Gold, Nickel, Coal, Iron Ore, Chromite, Silver, Cobalt	Petroleum, Natural Gas, Rare Earths, Diamonds, Manganese	Copper, Nickel
+Poland	https://stat.gov.pl	Coal (Hard and Soft), Copper, Sulfur, Silver, Phosphates, Limestone, Salt	Zinc, Lead, Iron Ore, Uranium, Rare Earths, Clay	Coal, Copper
+Portugal	https://dados.gov.pt	Tungsten, Tin, Copper, Gold, Zinc, Lead, Feldspar, Lithium (Recent)	Iron Ore, Silver, Rare Earths, Clay, Marble, Slate	Tungsten, Lithium
+Qatar	https://www.data.gov.qa	Petroleum, Natural Gas, Limestone, Salt	Aggregates, Rare Minerals, Clay	Oil, Gas
+Romania	https://data.gov.ro	Coal, Iron Ore, Copper, Lead, Zinc, Gold, Silver, Salt, Bauxite, Chromite	Manganese, Molybdenum, Rare Earths, Uranium, Limestone	Coal, Metals
+Russia	https://data.gov.ru	Coal, Oil (Petroleum), Natural Gas, Iron Ore, Copper, Aluminum, Nickel, Zinc, Gold, Silver, Diamonds, Platinum, Rare Earths, Tin, Tungsten	Uranium, Molybdenum, Cobalt, Manganese, Phosphates, Graphite	Oil, Gas, Rare Earths
+Rwanda	https://data.gov.rw	Tin, Tantalum, Tungsten (Conflict Minerals), Gold, Methane Gas	Rare Earths, Copper, Cobalt, Iron Ore, Niobium	Minerals (Limited)
+Saint Kitts and Nevis	https://data.gov.kn	Aggregates, Minerals (Limited)	Salt, Sugar (Agricultural), Minerals	Minor Resources
+Saint Lucia	https://data.govt.lc	Aggregates, Minerals (Limited)	Hydropower, Geothermal, Sulfur Springs	Geothermal Energy
+Saint Vincent and the Grenadines	https://data.gov.vc	Aggregates, Minerals (Limited)	Hydropower, Volcanic Minerals	Geothermal Energy
+Samoa	https://data.gov.ws	Aggregates, Minerals (Limited)	Volcanic Minerals, Fish	Minor Resources
+San Marino	https://data.sm	Minerals (Very Limited)	None	Minor Resources
+Sao Tome and Principe	https://data.st	Petroleum (Limited), Aggregates	Mineral Resources (Limited), Fish	Oil (Potential)
+Saudi Arabia	https://www.data.gov.sa	Petroleum, Natural Gas, Gold, Copper, Phosphates, Molybdenum, Zinc, Iron Ore, Bauxite	Silver, Rare Earths, Limestone, Gypsum, Salt	Oil, Gas, Gold
+Senegal	https://data.senegal.sn	Gold, Phosphates, Iron Ore, Titanium, Limestone, Copper, Manganese, Diamonds	Rare Earths, Bauxite, Zinc, Salt, Petroleum, Zirconium	Gold, Phosphates
+Serbia	https://stat.gov.rs	Coal, Copper, Gold, Lead, Zinc, Iron Ore, Bauxite, Antimony	Molybdenum, Silver, Manganese, Chromite, Rare Earths	Coal, Metals
+Seychelles	https://data.gov.sc	Aggregates, Minerals (Limited)	Fish, Guano (Historical)	Minor Resources
+Sierra Leone	https://data.gov.sl	Diamonds, Gold, Iron Ore, Bauxite, Rutile (Titanium)	Chromite, Copper, Zinc, Rare Earths, Coal	Diamonds, Iron Ore
+Singapore	https://data.gov.sg	Minerals (Limited)	None (City-State)	Minor Resources
+Slovakia	https://stat.gov.sk	Coal, Iron Ore, Copper, Manganese, Chromium, Zinc, Lead	Magnesite, Feldspar, Limestone, Salt, Rare Earths	Coal, Metals
+Slovenia	https://data.gov.si	Coal (Lignite), Limestone, Dolomite, Clay, Aggregates	Iron Ore, Copper, Lead, Zinc, Salt	Coal, Minerals
+Solomon Islands	https://data.gov.sb	Gold, Bauxite (Limited), Phosphates (Historical)	Copper, Zinc, Rare Earths, Oil (Potential)	Gold, Rare Earths
+Somalia	https://data.gov.so	Tin, Gypsum, Limestone, Minerals (Limited)	Gold, Silver, Copper, Iron Ore, Uranium, Rare Earths	Minerals (Limited)
+South Africa	https://data.gov.za	Gold, Platinum Group Metals, Diamonds, Coal, Iron Ore, Manganese, Chromium, Copper, Nickel, Zinc, Lead, Silver, Phosphates	Uranium, Rare Earths, Lithium, Molybdenum, Cobalt, Vanadium	Gold, Platinum, Rare Earths
+South Korea	https://data.go.kr	Coal (Historical), Graphite, Limestone, Talc, Tungsten, Iron Ore, Gold, Silver	Copper, Lead, Zinc, Molybdenum, Rare Earths, Natural Gas (Limited)	Rare Earths, Lithium
+South Sudan	https://data.gov.ss	Petroleum, Gold, Diamonds	Iron Ore, Copper, Salt, Rare Earths, Uranium, Chromite	Oil, Gold
+Spain	https://datos.gob.es	Coal (Historical), Mercury, Lead, Zinc, Copper, Gold, Silver, Limestone, Gypsum	Iron Ore, Manganese, Potash, Feldspar, Rare Earths, Uranium	Coal, Metals
+Sri Lanka	https://www.data.gov.lk	Graphite, Gemstones (Rubies, Sapphires), Mineral Sands, Clay, Limestone	Phosphates, Iron Ore, Rare Earths, Copper, Gold	Graphite, Rare Earths
+Sudan	https://data.gov.sd	Gold, Petroleum, Natural Gas, Chromium Ore, Copper (Small), Silver, Tungsten, Zinc, Manganese, Mica	Iron Ore, Rare Earths, Phosphates, Uranium, Gypsum	Gold, Oil
+Suriname	https://data.gov.sr	Gold, Bauxite, Copper, Iron Ore, Diamonds	Rare Earths, Petroleum, Zinc, Manganese, Coal	Gold, Bauxite
+Sweden	https://www.dataportal.se	Iron Ore, Copper, Lead, Zinc, Gold, Silver, Tungsten, Phosphates	Molybdenum, Rare Earths, Uranium, Molybdenum, Diamonds	Iron Ore, Rare Earths
+Switzerland	https://opendata.swiss	Salt, Limestone, Gypsum, Minerals (Limited)	Clay, Sandstone, Marble, Hydropower	Minor Resources
+Syria	https://data.gov.sy	Petroleum, Natural Gas, Phosphates, Asphalt, Gypsum, Salt, Chrome, Manganese Ore	Iron Ore, Limestone, Marble, Rare Earths, Gold	Oil, Gas
+Tajikistan	https://data.gov.tj	Aluminum (Smelted), Gold, Silver, Uranium, Zinc, Lead, Molybdenum	Coal, Copper, Rare Earths, Lithium, Iron Ore, Bauxite	Gold, Uranium
+Tanzania	https://opendata.go.tz	Gold, Tanzanite (Zoisite), Iron Ore, Coal, Diamonds, Tanzanite, Tanzanite, Salt, Soda Ash, Copper	Tin, Rare Earths, Uranium, Platinum, Chromite, Graphite	Gold, Iron Ore
+Thailand	https://data.go.th	Tin, Tungsten, Manganese, Lead, Zinc, Gypsum, Fluorite, Iron Ore, Copper	Coal, Natural Gas, Petroleum, Rare Earths, Molybdenum, Gold	Tin, Rare Earths
+Timor-Leste	https://data.gov.tl	Petroleum, Natural Gas, Gold (Limited), Marble, Sandalwood	Copper, Iron Ore, Rare Earths, Chromite, Bauxite	Oil, Gas
+Togo	https://data.tg	Phosphates, Iron Ore, Limestone, Diamonds (Small)	Gold, Rare Earths, Bauxite, Copper, Manganese	Phosphates, Iron Ore
+Tonga	https://data.gov.to	Aggregates, Minerals (Limited)	Fish, Volcanic Minerals	Minor Resources
+Trinidad and Tobago	https://data.gov.tt	Petroleum, Natural Gas, Asphalt	Oil, Salt, Sulfur, Minerals	Oil, Gas
+Tunisia	https://data.gov.tn	Phosphates, Petroleum, Natural Gas, Salt, Iron Ore, Lead, Zinc	Zinc, Copper, Rare Earths, Gypsum, Bauxite	Phosphates, Oil
+Turkey	https://turkiye.gov.tr	Coal, Copper, Boron, Chromite, Gold, Silver, Lead, Zinc, Iron Ore, Manganese, Limestone, Phosphates	Rare Earths, Molybdenum, Antimony, Fluorite, Titanium	Coal, Rare Earths
+Turkmenistan	https://data.gov.tm	Petroleum, Natural Gas, Sulfur, Salt	Phosphates, Iodine, Bromine, Rare Earths, Oil	Oil, Gas
+Tuvalu	https://data.gov.tv	Aggregates, Minerals (Very Limited)	Phosphates (Historical), Fish	Minor Resources
+Uganda	https://data.go.ug	Gold, Copper, Cobalt, Coltan, Iron Ore, Salt, Limestone, Phosphates, Natural Gas	Rare Earths, Uranium, Diamonds, Tin, Tungsten	Gold, Copper
+Ukraine	https://data.gov.ua	Coal, Iron Ore, Manganese Ore, Titanium, Uranium, Copper, Zinc, Lead, Gold, Natural Gas, Petroleum	Rare Earths, Molybdenum, Chromium, Nickel, Aluminum, Graphite	Coal, Uranium
+United Arab Emirates	https://bayanat.ae	Petroleum, Natural Gas, Aggregates, Salt, Limestone	Rare Earths, Phosphates, Copper, Gold, Chromite	Oil, Gas
+United Kingdom	https://data.gov.uk	Coal (Historical), Oil, Natural Gas, Aggregates, Chalk, Limestone, Kaolin, Salt, Gypsum	Iron Ore, Lead, Zinc, Copper, Tin, Rare Earths (Potential)	Oil, Gas, Rare Earths
+United States of America	https://data.gov	Coal, Copper, Gold, Iron Ore, Molybdenum, Lead, Zinc, Phosphates, Potash, Silver, Uranium, Rare Earths, Petroleum, Natural Gas	Cobalt, Lithium, Tungsten, Chromium, Vanadium, Antimony	Rare Earth Elements, Lithium, Cobalt
+Uruguay	https://catalogodatos.gub.uy	Aggregates, Clay, Limestone, Minerals (Limited)	Iron Ore, Copper, Gold, Rare Earths, Arable Land	Minor Resources
+Uzbekistan	https://data.gov.uz	Gold, Copper, Molybdenum, Zinc, Lead, Natural Gas, Petroleum, Uranium, Silver	Coal, Rare Earths, Tungsten, Chromium, Iron Ore, Lithium	Gold, Uranium
+Vanuatu	https://data.gov.vu	Aggregates, Minerals (Limited)	Volcanic Minerals, Fish	Minor Resources
+Venezuela	https://www.datos.gob.ve	Petroleum, Natural Gas, Gold, Diamonds, Coal, Iron Ore, Bauxite, Titanium, Phosphates	Copper, Rare Earths, Lithium, Uranium, Cobalt	Oil, Gold
+Vietnam	https://data.gov.vn	Coal, Tin, Tungsten, Iron Ore, Gold, Chromite, Copper, Zinc, Lead, Phosphates	Rare Earths, Bauxite, Manganese, Molybdenum, Natural Gas, Petroleum	Coal, Rare Earths
+Yemen	https://data.gov.ye	Petroleum, Natural Gas, Coal, Gold (Limited), Phosphates, Salt	Iron Ore, Copper, Rare Earths, Chromite, Manganese	Oil, Gas
+Zambia	https://data.gov.zm	Copper, Cobalt, Gold, Zinc, Lead, Coal, Emeralds, Limestone	Rare Earths, Iron Ore, Manganese, Nickel, Petroleum	Copper, Cobalt
+Zimbabwe	https://data.gov.zw	Gold, Platinum Group Metals, Diamonds, Nickel, Copper, Coal, Iron Ore, Lithium	Rare Earths, Vanadium, Tungsten, Chromium, Manganese, Silver	Gold, Platinum, Lithium

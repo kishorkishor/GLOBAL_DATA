@@ -1,0 +1,19 @@
+{
+  "name": "3d-world",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "sync:data": "node scripts/sync-country-data.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0"
+  },
+  "dependencies": {
+    "three": "^0.183.2",
+    "three-globe": "^2.45.1"
+  }
+}

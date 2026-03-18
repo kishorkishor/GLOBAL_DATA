@@ -1,0 +1,159 @@
+{
+  "generatedAt": "2026-03-18T02:27:06.629Z",
+  "totals": {
+    "dataRows": 195,
+    "mapFeatures": 177,
+    "fullFeatures": 258,
+    "matchedToMap": 166,
+    "matchedToFullOnly": 29,
+    "unresolvedRows": 0,
+    "mapFeaturesWithoutData": 11
+  },
+  "unresolvedRows": [],
+  "fullOnlyRows": [
+    "Andorra",
+    "Antigua and Barbuda",
+    "Bahrain",
+    "Barbados",
+    "Cabo Verde",
+    "Comoros",
+    "Dominica",
+    "Grenada",
+    "Holy See",
+    "Kiribati",
+    "Liechtenstein",
+    "Maldives",
+    "Malta",
+    "Marshall Islands",
+    "Mauritius",
+    "Micronesia",
+    "Monaco",
+    "Nauru",
+    "Palau",
+    "Saint Kitts and Nevis",
+    "Saint Lucia",
+    "Saint Vincent and the Grenadines",
+    "Samoa",
+    "San Marino",
+    "Sao Tome and Principe",
+    "Seychelles",
+    "Singapore",
+    "Tonga",
+    "Tuvalu"
+  ],
+  "mapFeaturesWithoutData": [
+    "Antarctica",
+    "Falkland Is.",
+    "Fr. S. Antarctic Lands",
+    "Greenland",
+    "Kosovo",
+    "N. Cyprus",
+    "New Caledonia",
+    "Puerto Rico",
+    "Somaliland",
+    "Taiwan",
+    "W. Sahara"
+  ],
+  "aliasMatches": [
+    {
+      "sourceName": "Bahamas",
+      "mapAlias": null,
+      "fullAlias": "The Bahamas"
+    },
+    {
+      "sourceName": "Bosnia and Herzegovina",
+      "mapAlias": "Bosnia and Herz.",
+      "fullAlias": null
+    },
+    {
+      "sourceName": "Central African Republic",
+      "mapAlias": "Central African Rep.",
+      "fullAlias": null
+    },
+    {
+      "sourceName": "Congo (Congo-Brazzaville)",
+      "mapAlias": "Congo",
+      "fullAlias": "Republic of the Congo"
+    },
+    {
+      "sourceName": "Côte d'Ivoire",
+      "mapAlias": null,
+      "fullAlias": "Ivory Coast"
+    },
+    {
+      "sourceName": "Czechia (Czech Republic)",
+      "mapAlias": "Czechia",
+      "fullAlias": "Czechia"
+    },
+    {
+      "sourceName": "Democratic Republic of the Congo",
+      "mapAlias": "Dem. Rep. Congo",
+      "fullAlias": null
+    },
+    {
+      "sourceName": "Dominican Republic",
+      "mapAlias": "Dominican Rep.",
+      "fullAlias": null
+    },
+    {
+      "sourceName": "Equatorial Guinea",
+      "mapAlias": "Eq. Guinea",
+      "fullAlias": null
+    },
+    {
+      "sourceName": "Eswatini (fmr. Swaziland)",
+      "mapAlias": "eSwatini",
+      "fullAlias": "eSwatini"
+    },
+    {
+      "sourceName": "Holy See",
+      "mapAlias": null,
+      "fullAlias": "Vatican"
+    },
+    {
+      "sourceName": "Micronesia",
+      "mapAlias": null,
+      "fullAlias": "Federated States of Micronesia"
+    },
+    {
+      "sourceName": "Myanmar (formerly Burma)",
+      "mapAlias": "Myanmar",
+      "fullAlias": "Myanmar"
+    },
+    {
+      "sourceName": "Palestine State",
+      "mapAlias": "Palestine",
+      "fullAlias": "Palestine"
+    },
+    {
+      "sourceName": "Sao Tome and Principe",
+      "mapAlias": null,
+      "fullAlias": "São Tomé and Principe"
+    },
+    {
+      "sourceName": "Serbia",
+      "mapAlias": null,
+      "fullAlias": "Republic of Serbia"
+    },
+    {
+      "sourceName": "Solomon Islands",
+      "mapAlias": "Solomon Is.",
+      "fullAlias": null
+    },
+    {
+      "sourceName": "South Sudan",
+      "mapAlias": "S. Sudan",
+      "fullAlias": "South Sudan"
+    },
+    {
+      "sourceName": "Tanzania",
+      "mapAlias": null,
+      "fullAlias": "United Republic of Tanzania"
+    },
+    {
+      "sourceName": "Timor-Leste",
+      "mapAlias": null,
+      "fullAlias": "East Timor"
+    }
+  ]
+}
